@@ -1,0 +1,2328 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-30T08:50:12.866790+00:00",
+  "report_date_utc": "2026-11-30",
+  "timezone_note": "Generated daily at approximately 06:00 Asia/Kolkata (00:30 UTC).",
+  "model": "openai/gpt-oss-20b",
+  "source": "Google News RSS",
+  "companies": {
+    "tcs": {
+      "slug": "tcs",
+      "company": "TCS · Tata Consultancy Services",
+      "query": "Tata Consultancy Services TCS",
+      "model": "openai/gpt-oss-20b",
+      "source": "Google News RSS",
+      "article_count": 20,
+      "failed_article_count": 0,
+      "sentiment_score": 0.395,
+      "sentiment_label": "positive",
+      "counts": {
+        "positive": 13,
+        "negative": 3,
+        "neutral": 4
+      },
+      "trend": [
+        {
+          "date": "2025-12-15",
+          "sentiment_score": 0.8,
+          "article_count": 1
+        },
+        {
+          "date": "2026-04-09",
+          "sentiment_score": 0.8,
+          "article_count": 1
+        },
+        {
+          "date": "2026-06-16",
+          "sentiment_score": 0.8,
+          "article_count": 1
+        },
+        {
+          "date": "2026-07-13",
+          "sentiment_score": 0.8,
+          "article_count": 1
+        },
+        {
+          "date": "2026-08-24",
+          "sentiment_score": 0.8,
+          "article_count": 1
+        },
+        {
+          "date": "2026-09-05",
+          "sentiment_score": 0.8,
+          "article_count": 1
+        },
+        {
+          "date": "2026-09-09",
+          "sentiment_score": 0.8,
+          "article_count": 1
+        },
+        {
+          "date": "2026-10-01",
+          "sentiment_score": 0.7,
+          "article_count": 1
+        },
+        {
+          "date": "2026-11-25",
+          "sentiment_score": 0.8,
+          "article_count": 3
+        },
+        {
+          "date": "2026-11-26",
+          "sentiment_score": 0.2667,
+          "article_count": 3
+        },
+        {
+          "date": "2026-11-28",
+          "sentiment_score": 0.0,
+          "article_count": 1
+        },
+        {
+          "date": "2026-11-29",
+          "sentiment_score": -0.8,
+          "article_count": 2
+        },
+        {
+          "date": "2026-11-30",
+          "sentiment_score": 0.0,
+          "article_count": 3
+        }
+      ],
+      "articles": [
+        {
+          "title": "TCS Positioned as a Leader in Pharmaceutical R&D IT Services by Everest Group - Tata Consultancy Services",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM0NwMTFEcDlQLVhWS3FTU05CYzNRS0VJRUtBNW1PWXJRTmIyTkFrZzhoSVRoOWlkVHU3UGdSTzJIZFR6ZmVfN0xKOXhfLUNkU1NHa2xqWDc0TkZJNkswY1hUSnNyemVvZV9SWXdHa0lGQzJyLUlwWHpEdUg5bEk4Y0JOMW1wd0JGLURlYm5qWmc0UHFtR0VHWWtDOXlwZGRLX2g5OVM4dVk2c1pqNEFDQ3pjai0wWGN3SUpIUmxaQQ?oc=5",
+          "publisher": "Tata Consultancy Services",
+          "published": "Wed, 25 Nov 2026 11:06:00 GMT",
+          "published_date": "2026-11-25",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "Infosys, Mphasis and TCS Shares Rally as Nifty IT Gains Over 2%; Why Are IT Stocks Rising Today? - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZGNRVXd2MlJ4LTVfRlUwWWU5YU8yYXNtOGZNSEl2MWxzOWh0d2thTVVFTTNfV3gydlQzcEtJYTdNWUptUWRyczBaTzRwY1JuOTlhVlBQRENJSkUtdElfalo2YkZWbGUwc1RHZGoxV2gya1U0Q0RtSTg3Z2xKdmFPYTk4M1owaEhOY0xsdnJ2d3lXbWFIYllmTjRHeG1HcHVYN0NUWE9vTUxvY0IyT29ZN2o2SG90UjdzbG00RWtIeWt1R1FEZGFwLVdnalI?oc=5",
+          "publisher": "Kotak Neo",
+          "published": "Wed, 25 Nov 2026 06:44:30 GMT",
+          "published_date": "2026-11-25",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "TCS, Infosys, Wipro push Nifty IT past 32,200 levels - India Infoline",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV0lwUTI5X3djRjcwNHJlSkdmb3dfSy1XZFhicFRlRHNoajJSamh3SVZUN1J6RWVRZG9fRHd5a19PSmY4b1pTLTZKU1FEZGVTTzM1bDZmZzdLV3pLelVtZDBHR1FrYWlENXFCanExeXdaRl8wYTZ4UXhKTFBmbjZvVDc5dWpjSUJnTWxKYUZhT0U3YUZmQ1FrZmNn?oc=5",
+          "publisher": "India Infoline",
+          "published": "Wed, 25 Nov 2026 06:14:40 GMT",
+          "published_date": "2026-11-25",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "TCS launches India’s first lights-out factory lab to advance AI-first manufacturing - Tata Consultancy Services",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNXZ2UTdjb1d0QTVvWmMwZGVFX3ptZWR2UnBXOWtOckVCTU80R2c3Tm0xX0JDc2lCaWRaZlhSQWZIMXJES29uZ0h4OTI0NXRwMHFZeFU2OEZKWkJacTJLTlZWMnhaSVNwWTB0RTdmWnNlem91M3VOSlJPRC0wclN6bloxQnFpSlhMRmlROHpuMFk3bkRpWFY3eWJGcmV1NzJIV2djTW9hakkyOVBoSW1lZzA2eUlOQThfUWNOVF9tLXdLcG9UaFZnQjV3VW1LZw?oc=5",
+          "publisher": "Tata Consultancy Services",
+          "published": "Wed, 09 Sep 2026 08:15:20 GMT",
+          "published_date": "2026-09-09",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "Tottenham Hotspur announces TCS as Digital Transformation Partner - Tata Consultancy Services",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTFh0TGJRNWRwU2tmWmtPSk1CMUJ4cGtQVWlfc0RIUHVrNnZ0azFxWmduWS0zeU9QNVVtS3h5UVluVjZvdnhYUExCOU9iYk42SFdNRk1WamtIRlp3WWl5UUtfbG1XMWt3VHZLd3V2NWhoY3gxODNFZkt3YzZFS2tPbXhDV0R5c05tNTk3ZVNpNW5lamctSksyalVzV1hQRkp4Y2I4OWRFMHdlaTZuZTA0elFTX1Jpb1k?oc=5",
+          "publisher": "Tata Consultancy Services",
+          "published": "Tue, 16 Jun 2026 07:00:00 GMT",
+          "published_date": "2026-06-16",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "TCS Named a Leader in Microsoft Azure Services by Everest Group - Tata Consultancy Services",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS3VkWnNFdURXaWRKcFQxbHpfMTVfT00xLU1rU3h4OEF2QmRueHJSUWlHcDczQVF2VHRqbzdjQnJ4N0ZPaTY0bm1XalF6ZkJQNU5qdjh1VU5BWGg0SW4xU0lfb3hmTVVUdEZ5TnBiSkhySEx0azRKX0llNnkzUnRRaC1TWVY1RzZya2RsU3JsYUdtcUFfUnNfR2VvdVVoSWxSSlZNU0pyX3hfNG1nelRTNw?oc=5",
+          "publisher": "Tata Consultancy Services",
+          "published": "Thu, 26 Nov 2026 17:33:29 GMT",
+          "published_date": "2026-11-26",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "Tata Sons Board Meeting on November 30 Puts Tata Group Stocks in Focus; TCS, Tata Steel Gain Over 2% While Trent and Indian Hotels Decline - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTGRkSVdLZVFxb3dvcWlUM3Z3dEFrTXY4RlFTWVNvWmljbUFIMnB4Vm1sNjRLVDVtcGhWaHZGX2lUQnVqaTJSZk9NOXdSYTVMN3pBWE52ZTQ4b2xpUjhENDQwWHJHNDN6dHpfdjVaS01OazhjT0Y4U0ZzOWtnbTg2QWhneE1PUDVkcGlkTFYzVXBUeGx5T1VqQ2ZMMl9lLXZ3SFczTGhUSWZ6ajg1T2xpUFkyaVhhcDlYSXQybWxuaGtLdkd6Mk5kSGxkQW5DVkJCQy1lNGl4LXNTVHNCT19yTw?oc=5",
+          "publisher": "Kotak Neo",
+          "published": "Thu, 26 Nov 2026 09:21:14 GMT",
+          "published_date": "2026-11-26",
+          "label": "neutral",
+          "confidence": 0.7,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.3,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Titan, Trent, TCS, Indian Hotels: Tata Group stocks in focus ahead of November 30 board meet; latest updates - Upstox",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdnVyd0JKS3hTZUtCYVhXenhHT1A1N2x5WFJUbXVQUHFJMjctWF80a0VRdWxocnFtV1dVUHQ1aU12bFd1WHd0T1RHUkQwMExMRWpsQ05jcE9YRXBJQkFOUFQwcDVXdFlGOEVOenF3WjdsVzBrOEpaNDZaaWdXMURvVUtxbXFsbUFSdjBHWlQweV9zeVpZakZRZDRXcjgwUFh2ZDZ6dkNqRmxKcURvSUd1bTA0eGZTdFpyMmYtN2NReVdjTWlISGVlSGpCUUhmSjF4MHM2azBlSFJwLWczc1dYcEZ2RnZzd2RGMjkzemVpa2c?oc=5",
+          "publisher": "Upstox",
+          "published": "Thu, 26 Nov 2026 07:34:23 GMT",
+          "published_date": "2026-11-26",
+          "label": "neutral",
+          "confidence": 0.7,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.3,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "TCS renews its strategic partnership with Marks and Spencer - Tata Consultancy Services",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZTVLdE1ycmtLcVdYY3N4S2ZSYkYtX2RmWG0wdUd1cURMWnhPcDA0Vk9BWG5TMGQyOTc4WDNqU1NndWVwU3R0b2FweGppODdCcTBjOU5ubEhBQmJlX0VTYjdLcnJQSDE5eGtxZkhRYVU3ZWJIYmNqRF9OZjJNeVlHbTRVTW5FSXU1eE1sNkJKNzZHY05Ccl9keU43UGRTS3Y2bEE?oc=5",
+          "publisher": "Tata Consultancy Services",
+          "published": "Thu, 09 Apr 2026 07:00:00 GMT",
+          "published_date": "2026-04-09",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "Best Buy’s Global Capability Center in India to transition to TCS - Tata Consultancy Services",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUDFheXBmM2NpaXpIY1lsemtlNGlZbVAxSVRzRV9Ic0ZmanJYTzlRSHNmSlRCMkxrTUhZTk5sU2NoejFuUVljTVdwVGhrM0ExRWlZbFN5clhPUTVMX25FRUNiczB1NHg3ZVUtZHRSRnd1ckNxMFJmdTMyUE1IVkhTRk5DM2daLUdEc1hmVlMzM0JEXzQyZlZxT1gtblVPeU5Gb1ZvMXgyd1lQdUJpQlE?oc=5",
+          "publisher": "Tata Consultancy Services",
+          "published": "Thu, 01 Oct 2026 07:00:00 GMT",
+          "published_date": "2026-10-01",
+          "label": "positive",
+          "confidence": 0.8,
+          "positive_score": 0.7,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.7
+        },
+        {
+          "title": "Why has my teachers' pension stopped? Members report missed payments after the switch to TCS - Nacionale",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUlBHWVN6ZDN3WkNoYTBtYjRfYWZneThOQU53Wm1KTDNENVpSMkMwNzQxREZoeEEzT05jUms4TWpEcXFuSFRuSm90RGRseWRVNGtFbl9tV0syM1FfNzBicmpqeWd5aE5OZDZyNVM1TE1kdGx2ekhrTVUyZ281VTY0N1lzMngxT1E1VVpNaGFUMjhBdkNOMXVEX3JfT1hSSmV1Q203aThJSkU3bkRqOVlkTWJCS2RWMENMdWZ4YThfV0o?oc=5",
+          "publisher": "Nacionale",
+          "published": "Sun, 29 Nov 2026 09:28:39 GMT",
+          "published_date": "2026-11-29",
+          "label": "negative",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.8,
+          "neutral_score": 0.0,
+          "sentiment_score": -0.8
+        },
+        {
+          "title": "Teachers’ pensions stopped as transfer to new administrator unleashes chaos - The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ0k1cmVWTFRKUmRxT3NSYWZpY2lwT2p1MjgzM0MtT3JXejAyQy1HZ3ZpYUJ1NFJlRlRRTEJETURlX2ZPNnZpNmtqa29KTkQzZ3lEcWtYR1gtV2RKMWhHSEFnSDl0cHZ0Z29YWTNnM0l2N3V5RmJ2TldRUkVadlJuNHU5UHNNa0dONHZhOE50eDl1SUhkV3ZYNGVGQzl1QW1tc0F6RFBUSDBXeGFhckVJZGc2SU91b3BNWlI5UnV3?oc=5",
+          "publisher": "The Guardian",
+          "published": "Sun, 29 Nov 2026 07:00:00 GMT",
+          "published_date": "2026-11-29",
+          "label": "negative",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.8,
+          "neutral_score": 0.0,
+          "sentiment_score": -0.8
+        },
+        {
+          "title": "Tata Consultancy Services Ltd. Technical Momentum Shifts Amid Mixed Market Signals - MarketsMojo",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSDVPekFsRXV2bHhiSlBzcTY4WEZUSFc2cFZwbjFueHR3RkpnYWxVcjgxUllRcGQxTlZ6ZzFmaHlCdDNwM1lwOHlsbDNaam90M3VNaXJpNlp3UzBrVktHbU1sdHRYN3lUN25FNnNET3VzM1pfeVZ4MWl2OFBiX19YUjZFWHZNWC1zU05zRXJtZmhxd09QbzRkXzJ6YnlZNHZwMmw1R3BjcGc2aHowdVdNY2JpQTFmOWZ4MnZBN2REejdTNWdNWjBNQzA5ZkcxLU9wMGNLSzNB?oc=5",
+          "publisher": "MarketsMojo",
+          "published": "Sat, 28 Nov 2026 09:37:09 GMT",
+          "published_date": "2026-11-28",
+          "label": "neutral",
+          "confidence": 0.7,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.3,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "TCS’ HyperVault to establish large-scale AI data center campus in Telangana - Tata Consultancy Services",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdDI1czBnVzJ4dmNyLWl6RnZBWTBQS21mT3JIWGdvbVVmS3VHNjFkckRLd2R4OEVBU2VMWEZxRFZlaklpLW1rT1RoN0dyeWRnUGhLZzZGcmJFaWNZN1FmdFc2YXFEUW16QlZWRWNfeEhRWll6WUI3b1M0ZG1GMWUxb0RmVGdwWnRqMEpRazAwWG1kbjk4T0NEN29QTFNZVDJCTWl0d2ZmMjFUNnlNRVZKRV9PN1RNSFNuUnlEa3dQdw?oc=5",
+          "publisher": "Tata Consultancy Services",
+          "published": "Sat, 05 Sep 2026 07:00:00 GMT",
+          "published_date": "2026-09-05",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "Teachers’ Pensions Payments Stop After Switch to Tata Consultancy Services - Daily Voice Of Asia",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNUF6VlFzMTE1Z3pYbmdKN1FQd1pqWEZjWjNMS3ZkSWVfc0UyMmVubFFjLXRkSEo2Y3RVT3gtRHFtdHJNRE9PQkNUSi01b3ZtQnBwbEpwcVVWR1gwQ1RhemI4eWFSSVp6RWdDNDRtQW1QaGgxeVdMSlRNbFYwSzF1NmJZVlozbzlkYVF4Q0NNVW03WkV4bUlfVFl0LWV3UU1HcF82VUNob2xnQWM?oc=5",
+          "publisher": "Daily Voice Of Asia",
+          "published": "Mon, 30 Nov 2026 02:22:28 GMT",
+          "published_date": "2026-11-30",
+          "label": "negative",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.8,
+          "neutral_score": 0.0,
+          "sentiment_score": -0.8
+        },
+        {
+          "title": "Stock to buy today: TCS (₹2,575) - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRmxkXy1wZ2NGWXFhZmx3QUZFWE1Sb2p6QXJLVmtMNVdCRm9KS1BPdWdVR01RUVRyQUhyN0JaVzBvWGp3c2ZfdTQtX1hvTlUzQWpOOGVyZ1VpYjF4Q2R2c05oLVRkcHFCNkVJaGZKNWVpU1Q5Q1pyNk1waW5VOFd6dFh1NTFwbVA3YXZJWnJR?oc=5",
+          "publisher": "TradingView",
+          "published": "Mon, 30 Nov 2026 01:33:00 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "Weekly Recap: Job-cut allegations and TCS technical breakout - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWnpTSk5pZVJzWVlWcHZ2YkRBc3QyNk1CeENIbnJiOFFJS1FlV1Z5SHBKUXNhUTR3d2I3bEZFUlllWFRNYTNlbmpnUDhGRTd0TXl6QmJ5R0huSEs3SmtQNzBucXZadDlIV3dFVU9CelhzaDBtQm9MNlhETGl3WTZnbmtEaHd6YW5IRDBnQ3RBa2psLUUwOE1YOHgzZ1U0TVRwR0tvbFo1S2dIeGNudktTTFdKX0JzdlotbU9sdl9R?oc=5",
+          "publisher": "TradingView",
+          "published": "Mon, 30 Nov 2026 01:00:00 GMT",
+          "published_date": "2026-11-30",
+          "label": "neutral",
+          "confidence": 0.7,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.3,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "TCS and Porsche AG Partner to Accelerate the Future of AI-Powered Mobility - Tata Consultancy Services",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTHNfb0V1MnUxOER3aVZVWEhUVHdHazRpdjFrZGktY3IxWC1wbzBCZ3Bjd1pMQk1FNk1kWUwzOWJMM05NVURRUHFjUURNMENHLXdfWlZFRmc3bms5US03cFBrRzk0U3pMR2hSempVckJMakJSU0Q4N3Y0emlWVWFHcjlwMUlxeGFGR3dLdFluTzhXSGp3UlhJRVZmWjNTVGlWMl9FX0dVZUJpTzRZcExacjBScV9BU3Jx?oc=5",
+          "publisher": "Tata Consultancy Services",
+          "published": "Mon, 24 Aug 2026 07:00:00 GMT",
+          "published_date": "2026-08-24",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "TCS Opens New Office in Romania to Power Up its European Delivery Network - Tata Consultancy Services",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUWtiY3RBdGNBdUZWZDdkU1Jwb1pLdnhZbUl3MjZtWDRPT3JnTDhFMGYyejJVdzF4NEtfZUxZVHBuU2YzUXd0RlpvckNiWF9idUQ4V3VRLWRqZG5hV0FmdlR4c3JGaDAwVGlfSTlVU1FRZXdNNlNwQS11SGh0TldkSFFVSUgyQkpNdWczZTd4QUxHYjM2eGpONnpVVVFrV2VtSkR3X2I3NVBfRDFSUmx2ZjN4d1J1T0RF?oc=5",
+          "publisher": "Tata Consultancy Services",
+          "published": "Mon, 15 Dec 2025 08:00:00 GMT",
+          "published_date": "2025-12-15",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "TCS and ABB sign multi-million, multi-year deal to transform global network operations with AI - Tata Consultancy Services",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeThfQmFyeEZvNFJ3NjBrYlVaQmh1Y05FX1VGUVo3dmhvenRKTjhReGtrdjJGZ3BTQTZKY0I2R1JFWUdYQm5ISzEyM1RiQlUxTWhERm83eF9udGFEMDZiUVUtWVJQbzVvUmZTWHFTTWVzN0pacFVLMjI5b2t6SzA0czZWak9tQmE0UXRhcEZ6VUI2VGdWNFphdzFySC11elhOc29qaHY1NTE1QVNjb3ZpTXBXMkdtb29qV0diMGxQOHZiQzA2VG0zaWgtZmU2dlpzOExhWWhzYXB3TXVWTDN3Uw?oc=5",
+          "publisher": "Tata Consultancy Services",
+          "published": "Mon, 13 Jul 2026 07:00:00 GMT",
+          "published_date": "2026-07-13",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        }
+      ],
+      "methodology_note": "Groq openai/gpt-oss-20b classifies the tone of public news headlines and summaries. Scores are model-generated text assessments, not calibrated probabilities, stock-return forecasts, recommendations, or investment advice."
+    },
+    "infosys": {
+      "slug": "infosys",
+      "company": "Infosys",
+      "query": "Infosys India",
+      "model": "openai/gpt-oss-20b",
+      "source": "Google News RSS",
+      "article_count": 20,
+      "failed_article_count": 0,
+      "sentiment_score": 0.585,
+      "sentiment_label": "positive",
+      "counts": {
+        "positive": 17,
+        "negative": 1,
+        "neutral": 2
+      },
+      "trend": [
+        {
+          "date": "2020-11-24",
+          "sentiment_score": 0.0,
+          "article_count": 1
+        },
+        {
+          "date": "2020-12-14",
+          "sentiment_score": 0.6,
+          "article_count": 1
+        },
+        {
+          "date": "2022-07-21",
+          "sentiment_score": 0.7,
+          "article_count": 1
+        },
+        {
+          "date": "2026-02-02",
+          "sentiment_score": 0.8,
+          "article_count": 1
+        },
+        {
+          "date": "2026-06-03",
+          "sentiment_score": 0.8,
+          "article_count": 1
+        },
+        {
+          "date": "2026-11-25",
+          "sentiment_score": 0.7667,
+          "article_count": 3
+        },
+        {
+          "date": "2026-11-26",
+          "sentiment_score": 0.72,
+          "article_count": 5
+        },
+        {
+          "date": "2026-11-27",
+          "sentiment_score": 0.05,
+          "article_count": 2
+        },
+        {
+          "date": "2026-11-28",
+          "sentiment_score": 0.0,
+          "article_count": 1
+        },
+        {
+          "date": "2026-11-30",
+          "sentiment_score": 0.7,
+          "article_count": 4
+        }
+      ],
+      "articles": [
+        {
+          "title": "NSE overtakes L&T, LIC & Infosys to enter India's top 10 by market cap - Inshorts",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTWsyUEpvRG5VdUNpbVdYekU1Ui11SUw2RzNVNlhucXYwemNsdEZJN0tiNGJmYXljR3BmNG9pQXhrem9hTG9DODdOWFJhOW84azVxY085Vlg5UldqdnZ5ZEpqdDdaQ3lJX0N6dy1hYWp6WUJxc0hYMXpuLWtCTTg3N2hHSnRXMHUyUjRpS0NTYWRVeHBPQTMxaFNqVlB2WEoyd0xTSHVreUQxRkt6dWFOOUJ5QQ?oc=5",
+          "publisher": "Inshorts",
+          "published": "Wed, 25 Nov 2026 12:28:49 GMT",
+          "published_date": "2026-11-25",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "NSE rises 5.5% to enter India's top 10 most valuable companies list; overtakes L&T, LIC, Infosys - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSHBBSDZnUHl3NVlsNFdxeXEwYWk1RFlQczZBV01VY183LTZhMWJiUEJWMnVhYUVtRjZPYVJya3FBTGZzcC15MUlvdGxrZjZObHZVQ1VicXlBSjJUVTlFM2ZnOW51aWxPOE5WUVBhUmNwdXFBNU1qVnNyZE4yT05rcUhhUDJoVklaYnMxeG1KWnRPRmF3RnpMdmsxS3o1YmJFeG80LUhvMVd6cm83LVJPZ3pYZ3Z3STNrT0YwZmt3c25xRnpweDNiZDZGNVlhLWpnRzk0WTUtTFBpNndyY1piY3NjTVdHUmpiNGtHX3ZvUGtmQ0k5elHSAfsBQVVfeXFMT09QNF81bUdMbk9zUGM2TDhCTlByM28xTzYwdG1vd1ZVUDAtMllLMGRZaFVrZVhYQk9LVW1udVRBbHMtZ3N1Q0hZMDhrYmdCYTF0TFNEY1FEcHJWSnlJMHZnVEF2WERYUzJLMWlhdGdweEZ0V3hCNmlBZzJjZDg2QjFpUksyR3RxTlpGVzhheUNlZnljQS02MFM2cXNGSUtaMjNlaWRPXzhvMDc1STRNTmNsdWViUWZFbHFlYVJlcWRtdzN6OGZMblhJZnpPdUJ0WkViOXA2YjBGOWZqZ2lmM1FBUFQwYl9BLUxBaGZERnMwNGVFQ0tkZExpems?oc=5",
+          "publisher": "Moneycontrol.com",
+          "published": "Wed, 25 Nov 2026 10:26:13 GMT",
+          "published_date": "2026-11-25",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "TCS, Infosys, Wipro push Nifty IT past 32,200 levels - India Infoline",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV0lwUTI5X3djRjcwNHJlSkdmb3dfSy1XZFhicFRlRHNoajJSamh3SVZUN1J6RWVRZG9fRHd5a19PSmY4b1pTLTZKU1FEZGVTTzM1bDZmZzdLV3pLelVtZDBHR1FrYWlENXFCanExeXdaRl8wYTZ4UXhKTFBmbjZvVDc5dWpjSUJnTWxKYUZhT0U3YUZmQ1FrZmNn?oc=5",
+          "publisher": "India Infoline",
+          "published": "Wed, 25 Nov 2026 06:14:40 GMT",
+          "published_date": "2026-11-25",
+          "label": "positive",
+          "confidence": 0.85,
+          "positive_score": 0.7,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.7
+        },
+        {
+          "title": "Infosys, TCS and Wipro scale Microsoft 365 Copilot to over 300,000 employees - Microsoft Source",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOG4zc2VVWGtUTllEdVFnd1BLVm9aRFlkM3EtU2dWQ2hMcTdqYUtIREFvdnZ1b2tTdEQxbkI0NmVfNmptNmEtanZqUmRkYTd3bGxRMkYyVHZmMjdkMzBRRGRqX2RGVUwxbmw2cGd1Q0NFMks3cWFqM0hiZXNiWTVlQXN5bW9YcXcwN2pBeUlLeG5uTFNiR19KUjVjWGVPanNDZlpvNnNSNWVwdGJMeHgyTWJVSGlucUlsUHZvdXQyRXQtRVE?oc=5",
+          "publisher": "Microsoft Source",
+          "published": "Wed, 03 Jun 2026 07:00:00 GMT",
+          "published_date": "2026-06-03",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "Anastasia Lackzo - Infosys",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15dnhvTDVMd19fTnFiZWgySVFUcUtiSGlxUi0tc1A5WEZuMnp5U1JxTUdPRS0wVmNXNGtaTW42Y2JFd1FzMm5yR0Q3Z2hTQ2VBUUFzTWx4WTlvaTVMdS1xZG1pVk9McEZ2RGdJTURZQ19YNkFjTmc?oc=5",
+          "publisher": "Infosys",
+          "published": "Tue, 24 Nov 2020 09:59:01 GMT",
+          "published_date": "2020-11-24",
+          "label": "neutral",
+          "confidence": 0.8,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.2,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Why Infosys Share Price is Rising - Equitymaster",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYkdHMHJxc1JZTEZmZ19RZ2RTYVI1SDd2WE1ydG9TbW05M2VhSF90aTNTWG12ZThvc1hOa0hpWlJCTE1MdnNyMkpmQ1J5NDZVMHhzc0ZpYms2R2Y2Z09mRmxBaFZNVFNROEhucDdzbFB6Y1FGbVpsMG54V1c4WE43N0Zzam9jV1Fsc25IdHh4YnJxTEh0S3FReFRNdlpQX3F5VF83LVJn?oc=5",
+          "publisher": "Equitymaster",
+          "published": "Thu, 26 Nov 2026 11:15:36 GMT",
+          "published_date": "2026-11-26",
+          "label": "positive",
+          "confidence": 0.85,
+          "positive_score": 0.7,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.7
+        },
+        {
+          "title": "Wipro, TCS, Infosys push Nifty IT to 33,000 mark - India Infoline",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQVd1aHZ2UUZNbThlVGo3Sy1EcnFJeEtuMWkweTVScHRWTkxYQ0hkSjRGa0VGbTNhUndaZzZlTFpOOFlmU2pCbnhybXJHRTl4ZzRNemRnWVk1ZjBrclZINGRNOGNHVFVzbDByZ3gzMlk0aDFKdHhnQktoNlc0UVhKM1dpNmlPb0lDdEpnYlE1ZE5vVFhw?oc=5",
+          "publisher": "India Infoline",
+          "published": "Thu, 26 Nov 2026 06:50:14 GMT",
+          "published_date": "2026-11-26",
+          "label": "positive",
+          "confidence": 0.85,
+          "positive_score": 0.7,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.7
+        },
+        {
+          "title": "Nifty IT jumps over 2% as Wipro, Infosys, HCL Tech rally; Indian IT stocks defy global AI weakness - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOR18yNk5kbFpsZmkycUFRV0pwYnY3SHo5RXdya1JDTUtBczBab201UzdlRGJMek8yS0EzNGZKYXJNbDFXbXM2UHh3cHNRamNMeVRzOE5RZTltVU1rY3k2TzJ4WGlQS2VmdldFYkJpNFROMEs4VEU5S3JMcGpDc3ZubVhsTTlhWDlnUUZnV3FyeTBPZ1NESWxvZzFEZWkyVUp4Ym9ITVRvNlhfQTh3eURlTFA2aUFqemE0UXhTakZIdm1GZm42QmRkUm9iamRRY1ZobXFEam1wNnowT0NhV3VVN3g1QW1WUTdFWnVuTVp3?oc=5",
+          "publisher": "TradingView",
+          "published": "Thu, 26 Nov 2026 06:16:00 GMT",
+          "published_date": "2026-11-26",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "TCS, Wipro, Infosys to HCL Tech shares: Why are Indian IT stocks skyrocketing despite Trump's tariffs threat? Explained - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxONU9DRklyMkE4SndGNnVPZWgtb0FWdFFZcTBGZHFaRFVZanJTR3pia0tFaUoyS2djaHJRUWstaUxYcjltc1ZRak9ZWkZoWjlRaGFqRW42YnhIZUpadFByY192VVh0UkoycEFTQzI1b3VzcWhoN09LLU8td3RLYU90ZFlLV01RdDRqVmNNTnkxUFhkVXhRdHhQSnROWEhVa0xpSC00TzhxVm4yb2FtaDc0aHFnMWxVcEQ2eWVJQTV5TXJfU1hzdnZZT19TTWtGTkxPMXBkcm1oRi16ME4tMVo4SHlhTlVOTVNnUGRHbDdzRGZpai15dzJPUnlSNHVsWXVVTmpsYi04SVlQQXVMYTlXRzd30gGXAkFVX3lxTE9UMlgyV2JDSm9MUTJHbGp6OThvMFlabFpTNm5xZ3d1T2phSkZXY0FteHRHSGlsbDVDTU1nb3E3YWdBOGhKZlhzbjlGcV8yOFAtY2dIYWtNcmtNSGtHTzNXV2tJWEM5TGxPbTM0TWNKYkdtWDdVVmZsTl9vUmlyeUxxTHYwa3J0UTQxNTlxMlp1RFlJWHRFRmpaLUsyQzN5c3F2bEx5b1RuTWdvR2ZsaHRLOEwzWEFUbWJUMXVrOW45MFk3eEIzMWczWU00cXRxV3VwVE5laERmcGhWQlR6bUhOZ2JqcEE0YTJUajBTcEpvY2dfVTJ2b3puQUM1TjZwaXJEWW1vZUNjRldnbU4yMU02TFhqbWFEYw?oc=5",
+          "publisher": "Livemint",
+          "published": "Thu, 26 Nov 2026 06:14:18 GMT",
+          "published_date": "2026-11-26",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "Wipro, Infosys, Coforge: IT Stocks Rally As Bernstein Sees A $2.1 Trillion AI Opportunity, But Warns Of A Widening Gap - NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPVFppaGo5VkhoSlNXLUpKRTg3TklWREluOVVyTlVBNEZ2V2lkZTR5eDBFZ2NkdDU0aFlLckQxQVBtRFd4QkJRQ3FTekJZMFNhZmd5bmRJUllBVmFnem5ZRjM3QXNRMUstZi1GS1QxV1hlWi13NWN4dFJyekRTOWNtX2R2WTNONExVTlczVG5iYUhVR3g0NDN4bDVNcmFrWGRiVGdsaTFaaVpYOGZlR2dJSU94OUdrZGhEQUJheXI5SVcyNkppVWp6M3Z0SmlQZmVGVjlMc0hRRlotOXFvTDFEY1FPcjF2SVZyRklqR3U4WjBaaFlQWXNWc3ByNmk3ZHVMMmhzRnYwTmpYXzFXQm82RFppTHpPT0FR0gGgAkFVX3lxTE4wNVhGTXl5cnA4dC1oQ2lOUkFuQjRUNjlEeG9MUlRiVGgwWkUwUFplODFWeHpFVV8xMmZ0Q2xCQjFBV1NzalVQdmJRWHNnd1IxcFA1VjF2LUNZdnZQd0ZseXJCcE94a0h2c3M2bnpjRnczcmxldnVCQk5GR2NLWHkxTGFrU1BVSWxMNXRvODBqMHRKMjJ4UktWb3gtLWVhbkZiZ0MyblJ3REFnMERraDNlY09oZTJxdEhYZmFZVEhzX01rbS01Y01TR3haR2xXLXR1X1B2MlBxeEpCMFNjT1NTZTBSb001VkNuMlRadExCblJSV0c2a3JtVXo0Ym5xekI3WFY4RGVNTjhPVm01Z0RaVWhPTGZXZjlFc09TX1psbg?oc=5",
+          "publisher": "NDTV Profit",
+          "published": "Thu, 26 Nov 2026 04:14:16 GMT",
+          "published_date": "2026-11-26",
+          "label": "positive",
+          "confidence": 0.85,
+          "positive_score": 0.6,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.6
+        },
+        {
+          "title": "Campus connect- Sustainable partnerships for future-ready talent - Infosys",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWTVFTG40M0lYYWNQUnVETDJFa1N2aXc2Ukw4MnVRSWMxYUMxdUM2SnBYS2JncWxZdnVsZ3RBRl90ZDRjSFRDbm9ydUFCaEVyZzR5MTV2T0EtQnNUUVB6TVo4NnhscnhYb3h1b0NuZVc2SGY1S1lQUUExdWR5R0N0R1FLU3REYjJi?oc=5",
+          "publisher": "Infosys",
+          "published": "Thu, 21 Jul 2022 01:42:34 GMT",
+          "published_date": "2022-07-21",
+          "label": "positive",
+          "confidence": 0.85,
+          "positive_score": 0.7,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.7
+        },
+        {
+          "title": "Karunadotsava | List of prominent companies founded by Kannadigas - Deccan Herald",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYVV2Snl6bTJ6dDdFck5oNkVhMjNfeXBQSXN6SkhTQ3JjVnh2RGpRRkhORVkzWV9XQVktaEM5QTlYTHR0N3RHV0ladmlqdzFyczd3ZG5aTVN2MTIxdFEyTldRQXVrb3pkc0F1UlZqQ2UtX1hUa21aX2RwbUlsMVJuQjZLQXhrVHJISkNNZ0tGTXhaOUJqam1zdWlPZEVvVTQ2UWx5VWE5UXE0SmZ1bzdkV2VULTAyWm8?oc=5",
+          "publisher": "Deccan Herald",
+          "published": "Sat, 28 Nov 2026 04:54:00 GMT",
+          "published_date": "2026-11-28",
+          "label": "neutral",
+          "confidence": 0.8,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.2,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "India Market Correction A Buying Opportunity? Matt Orton Bets On Tech Mahindra, TCS And Infosys - NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNFlHVTktbXVtakNTNVdiOVFCZ08wSE53NlB0T2RlVm85YWxrSTA0QWViZWM2MjdyMTFMZjhicllTYXF5Sk5icWdHS0xRUGR0YTFRTVk3Sy1KSFlyQkxkQU1qSWV1ODV4TGFMdmlxN2NBMUlOMUltZjJBNFR5U1RmUTNvVXFrTnNoV1c3cDAwNWZKUHU4VzZlR2VkQXl2dld4ZE9kdnFLYml6R0NsaXJKdTJEUjd1MGV0VGl2cTJmOEsxTzdtXzRJMDVfbExrWXdPV0JZ0gHbAUFVX3lxTFBVVHRjUUVDSU02UFRDQzQyVzZmb3JMbHU3R2R4UUJraUxQRFZYWHVPclF6dXJHa1QtOG5yaHVidUxYdXQ1RmJJYWdmYmxGTVZiV1RRS0tNQjVSeTdEUEllUHZQaDMweEhPc2lQc3hMcjNSMTd5VXFFOUVmNl9DM0hzaVJNejdsMUZqNDBjV19BNTVSRFRUMlZOdEZrcEpjczY3cjZGWmdFRmdTaThqVnAwUzhLTnBlTVhTTzhRMFhhcFdVZ0YyZ0xrNU1wS0FPN2hUVnBYQnhxZ01WSQ?oc=5",
+          "publisher": "NDTV Profit",
+          "published": "Mon, 30 Nov 2026 07:04:05 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.85,
+          "positive_score": 0.7,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.7
+        },
+        {
+          "title": "NIFTY50 surges 200 pts, tops 25,800, SENSEX up 700 pts; banks, Infosys top gainers, IndiGo slips over 2% - Dailyhunt",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVjNWT1BUUDJpdFMyVnpuSERCa3BNQ3JKMHowN19PTGU1RkNsMDJCYTN4eVlmOVBSSVl5RDVidU14X1NidWtGNzBPRWxfcTlpaUE0Rmh2Z21jVjEwd3RjUG9xYTI3MUs4WlVCVUZkY1V3WFBPZ041VzJQMEJvWG5ISW8zSHRwRTE1b2t4UXdwM212NWVRSm1VMWxGSkltRUJOTlZaVUROOGdvLU1CUlpmVEo1elVhUk82SjFHdEZ4TXh4Uk5QNm1ORFZrM1ZSUUF6eDQyVHFPank5VkdMRWo4cFJhZEpCQmFreENjLUxCcmZzMkQ3ZF9YOXFIZnM3bUppMXlmb1NmZ3dOUQ?oc=5",
+          "publisher": "Dailyhunt",
+          "published": "Mon, 30 Nov 2026 05:14:00 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "India is an AI force multiplier for the US: Infosys veteran - Tech in Asia",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rajVwQmZVc05ZQ1ZLUTRtVTJsdXMtR0lMNF9ZM2UxVHBoSm92UTNTNWZ3SExrdC0tVW5VUFNLb3J5Zldsa3hmaXJLZzNDTS1lYVZUNVJwZ04taXVEODJqYUZxTUMtdWl1bnN0RW9Sc3V5ZTg?oc=5",
+          "publisher": "Tech in Asia",
+          "published": "Mon, 30 Nov 2026 01:00:00 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "IT giants' H-1B approvals hit 17-year low, Infosys bucks trend - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNczZOczFNblFicGlBNWt2QzlXMEs4anZmTHlPTGtVWjhmaVNNWl96Vk1JdGRGTXVxTnBXR0Z6OHdpTHRqd1BKcW95RWx1cWlZXzhqRXdnWExDeEs5VlRmWUNFejVUQUdhM1FTTHpFZlAwQ1JXUnZ1OWZ5UFZ5NExab2dIRzlKS09DU0Nna0tIYTdreWRuZWhIaWZHYUZlUFJvN1HSAacBQVVfeXFMTlJDTlBDRmFmXzVacm44MEJaellDdE1yRHBxcjVKaGppVUtXRHdVOHpCa0EzalozaUlXbk1DQ0FYdkMtWGpsYWUzX25XUWpTLW1OdlM4TldDeldmOG9FaHlKX205dVdPMGg0UnJqaFZZWjBWSFpZSVNRakplbkcxY1ZTSGs1VkFKQk1RR2htWHVuM2hxSFNwc0R2SV8zUnlpZXdsNzVLamM?oc=5",
+          "publisher": "Livemint",
+          "published": "Mon, 30 Nov 2026 00:30:44 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.8,
+          "positive_score": 0.5,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.5
+        },
+        {
+          "title": "Waging War Against COVID in Karnataka, India - Navigating New Possibilities - Infosys",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMGliS0ZxOEpMc2lYcDljZ29FTy1ncG5aTURNbV9HSmhibDFzZy1EOWlzUW5YQnFFUXNlVEs5eVVkZWw3V2VWTWJzMVFPN0txUmZCcjBJa0NueUpSdC1SRkVkaEVTczJ5Qm1WdnpwVF9jZVFWSzFlR0U5TS1RbUV2NWVPTEFaSEx1QjRURWdzTmJCOTFLX2dpNGpB?oc=5",
+          "publisher": "Infosys",
+          "published": "Mon, 14 Dec 2020 21:32:10 GMT",
+          "published_date": "2020-12-14",
+          "label": "positive",
+          "confidence": 0.8,
+          "positive_score": 0.6,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.6
+        },
+        {
+          "title": "Infosys and Indian Institute for Human Settlements Host Second Edition of BioConserve Summit 2026 to Advance Urban Biodiversity in India - Infosys",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY3pELWV3UEtxSExsU2FScFJUSC1wTGVTUVdGZlJUd1FkOFhiN0hEWFpMRjRUMjRmd3E5WWdiZW5ycEFlNG9adjc2X3dxUFNucjU1dTBTdld6dE8xVjBBRTl2cTRVeVFPdGFESkU4S19wek41S29mNlNwQ0FGdWc2eGVGSWJuRlZZSWVIdHgycThyay1rZ19RSFdB?oc=5",
+          "publisher": "Infosys",
+          "published": "Mon, 02 Feb 2026 08:00:00 GMT",
+          "published_date": "2026-02-02",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "Infosys H-1B approvals jump eightfold in Texas as state prepares to reverse hiring restrictions: Report | Hindustan Times - Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNNjd1azhoY255NlkwTkJlb014dEtCOEh3d1g2bmc0bkNwNGljeVBabGpqd1p0WWV3blNYYlN1NTJPUktNV3NpUGJOOV95ZnU3Z2dod1pyVnZwcVRIdlNsSE5EVmdqWnhZSm1XLUYzcm1XM0hPa2xtdEdidXVhNExHdTMwU1N1NTVQa211anFpblhtcHNtNUNRRUFNQ3c1aGlPMGs5ZjdWdzN6dlV0RFAtcVB6dXprNEsxRGpCaWFic2dCQkFOMW5qc041SU55bWlRcGN0SGFMZjBNTWUwTEZoMnBVNW53NG1SSk55YkNUcFVwLXVIcDhaMkRrNHhXYVBUN3pV0gGIAkFVX3lxTE1OVWJyOWlhU2FpQnhrcjhIUnZLdlNNT3ZrZ0FJMGRELVRXM2JtenhHU0gyZVVsNGZLbE4wNXpUeS1mSEFqT1BKZkNhdEQ0R1lQZVROMHMySUlhUU1UMnZVcHhHMWJBYmNnN3YzMWVzZjNlYVgtWUFaRWtBNHdKZlVNN0tMaUZVT0h1Z0xyWmtILXdtYndIRExXankzcjRVX093RUx0LVZLZFlTZ0stNjBzejB6Z2VuY2Q1aGlRUWg0eGc4ZFh5R0QtTGlaZW9uRWdYSmhiYlRldGxST1lKOWVmRFZ1Yno3MWRUZWxtQXhDODlKRDlTN0dsdGQya0dsREpwTFZQSEMzQQ?oc=5",
+          "publisher": "Hindustan Times",
+          "published": "Fri, 27 Nov 2026 07:52:40 GMT",
+          "published_date": "2026-11-27",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "Sensex Today Trades Lower | Nifty Below 25,850 | TCS & Infosys Top Losers - Equitymaster",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS29qbHZCcmtEQjRjU3R4RjFsVDlybHdHazNGcEZVRW9mazJfOG4zNWJmSzU1a0EwX2l0aGNjdWRVb0NRSllxcll0QlpSekpHTlFHbXlxSEphdHpwdVhodDVaMWlkUVRMWmxLOTVpVFpCemxYeVV6LWwwd0hyTU9RUm1sNVdXRmoyRHNENkNmMmUwZXZhNjFMYUhGSUJzOU9veEJTRzl6VEYzRnR4Ung3dGN4QVRtV3h4RnhEQ0U4UTJuWkIzZXd0b0pB?oc=5",
+          "publisher": "Equitymaster",
+          "published": "Fri, 27 Nov 2026 04:30:58 GMT",
+          "published_date": "2026-11-27",
+          "label": "negative",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.7,
+          "neutral_score": 0.0,
+          "sentiment_score": -0.7
+        }
+      ],
+      "methodology_note": "Groq openai/gpt-oss-20b classifies the tone of public news headlines and summaries. Scores are model-generated text assessments, not calibrated probabilities, stock-return forecasts, recommendations, or investment advice."
+    },
+    "reliance": {
+      "slug": "reliance",
+      "company": "Reliance Industries",
+      "query": "Reliance Industries",
+      "model": "openai/gpt-oss-20b",
+      "source": "Google News RSS",
+      "article_count": 20,
+      "failed_article_count": 0,
+      "sentiment_score": 0.29,
+      "sentiment_label": "positive",
+      "counts": {
+        "positive": 11,
+        "negative": 2,
+        "neutral": 7
+      },
+      "trend": [
+        {
+          "date": "2026-10-06",
+          "sentiment_score": 0.6,
+          "article_count": 1
+        },
+        {
+          "date": "2026-10-16",
+          "sentiment_score": 0.35,
+          "article_count": 2
+        },
+        {
+          "date": "2026-10-20",
+          "sentiment_score": 0.0,
+          "article_count": 1
+        },
+        {
+          "date": "2026-10-28",
+          "sentiment_score": -0.5,
+          "article_count": 1
+        },
+        {
+          "date": "2026-11-02",
+          "sentiment_score": 0.75,
+          "article_count": 2
+        },
+        {
+          "date": "2026-11-12",
+          "sentiment_score": 0.0,
+          "article_count": 3
+        },
+        {
+          "date": "2026-11-20",
+          "sentiment_score": 0.6,
+          "article_count": 1
+        },
+        {
+          "date": "2026-11-23",
+          "sentiment_score": 0.6,
+          "article_count": 1
+        },
+        {
+          "date": "2026-11-24",
+          "sentiment_score": 0.6,
+          "article_count": 1
+        },
+        {
+          "date": "2026-11-26",
+          "sentiment_score": 0.5,
+          "article_count": 1
+        },
+        {
+          "date": "2026-11-28",
+          "sentiment_score": 0.1333,
+          "article_count": 3
+        },
+        {
+          "date": "2026-11-29",
+          "sentiment_score": 0.0,
+          "article_count": 2
+        },
+        {
+          "date": "2026-11-30",
+          "sentiment_score": 0.8,
+          "article_count": 1
+        }
+      ],
+      "articles": [
+        {
+          "title": "Reliance Industries Shares Fall 2% After Jio Platforms Listing; Q2 Results on October 30 - India Infoline",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcDBtOWtWN3NEMjBFRVhoSloyU3JKNG5DNnlHTE5ndFRnZzQ5VmNMQjVULVJOVDRseEU4dnpCb0dSOEdRX1JsZUVCWHVtRjhMRkZvU3lfa2oxemIzZG1CZE80REdRSFpJTU9QWGNMckNZdTJDdE9jRV9XU3YxVVFyS3BacHRkdzFqWU1DRzR5Q0FLTDUtYUY3ZlJIY1BvbzJTR0p1dlI3LVRobnB0b0JYNWF2TmhGZDNLaXRrRENsU3RNaG5uR0MtQW5MQQ?oc=5",
+          "publisher": "India Infoline",
+          "published": "Wed, 28 Oct 2026 07:00:00 GMT",
+          "published_date": "2026-10-28",
+          "label": "negative",
+          "confidence": 0.85,
+          "positive_score": 0.0,
+          "negative_score": 0.5,
+          "neutral_score": 0.0,
+          "sentiment_score": -0.5
+        },
+        {
+          "title": "Reliance Industries Promoters Buy Rs 194 Cr Worth Of Shares In Two Sessions - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTlpXamVYRTZ5OGpKdWZDTENxZVdzb0JpNkhzaDlnS1JLN0M2QUVFWkZHMzJQQzJLLVhOa1c3aTFydWVJSENvVzhWQ2oxRWhiTzdpNDFVc1lUaDhBVk5QM0dKSEVEWjhOMUFtUXFiWjI4Q1lVcGp5N2ZCbmRDLS1NanU0QUNkcTduekFnbGNPdDVTMG1PS2NLYU9yMmtUeE5nbXJ2Mm5QOEJGclVVNDgzUlRLQ1h6Q1U4Snk4ZEllTVdSN0hmM25TMWpBUDU?oc=5",
+          "publisher": "TradingView",
+          "published": "Tue, 24 Nov 2026 10:14:14 GMT",
+          "published_date": "2026-11-24",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.6,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.6
+        },
+        {
+          "title": "Why Rubio is visiting Reliance’s oil refinery in India, the world’s largest - Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY3o3LVJjQV8xVkxMVGg0Q1FnaHhqa1hwZjR3R2djZ09kZ1QtOFZ2M3JtUDQtTm5yMUJUc2tseVNJbXNjOGFvVlBXT1EwTmgyTnJDVGxleFRqdDNhUG40WmxTS1VVTDhBWjBhLTR5U1haRUVncFhJVGs3U2psaWxTSk9IM3VwQWhQeHlRNTFaS1Rzb29ELXlwOTNFQmJHbTJnRjR0M2d4WUVtam5Cb04yNFNWRmXSAboBQVVfeXFMT1pxZVRhX0RrRi0tRlNtNHV2MG83OVV5TDE2Y2lrZ3NlNlFZZTJnc2Q3Rzd3dC1xRlFMY3M3eXEzR0RnS1hhU1hDc2NhVjlxcUs3OFZTOGRGN0NJdmFjQjNyVlhwcGJPbzUtdlFLUjJlRWN5SVdaTE4zVkRDTnJxSHduRXVQQUR5ZmgyakZVR1lsMUxZck1GYjVkb3l2WTRYMGFXOVk0YjVjajBHb1NNbHdwN1JQRF9wQUVn?oc=5",
+          "publisher": "Al Jazeera",
+          "published": "Tue, 20 Oct 2026 07:00:00 GMT",
+          "published_date": "2026-10-20",
+          "label": "neutral",
+          "confidence": 0.8,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.2,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "RIL shares surge 2.7% on Jio Platforms IPO expectations, Jefferies boost - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPT3owX3UyR2Rlb1FHb2RvaWhmdTNfOUhQLWR1blRqdWpLLW4xMnp0dWI3dlRXalU3MEVWREVPS2lGczVna3hibzNfa2tDNnJMdmxPOEp3YlZWTVB5NEVJUFpJM3B6RXdaNDJvSVJVaWdXQTI1Rkx3SXRoUUNCOVR1MURLWkV3N2xiM2YyRi1Rc0R0d2xycTA0cnVPem1ma0FnVm9KOE1Pdk50MXlGeXJnbFdZZU1OMUtDVXV3TVVDdTZRN2JHLVp0WWVwanJNcUpp0gHWAUFVX3lxTFB1MXo4Um1aRENFRWZUNFpDX1FHZWhTelI3T1ZjM29leWwxejFIczBmYzMyUzUyajBPUkd4WDIxSTk0YzljMDZKU3ZPLTJGUmFtLUMxSnRueWp0U3labkRZSE1ycmppQkxJQUNNNXM2MmZETTEtUDJwckM5R3JmdEVaYVktU2p2aDBRd3plQ3EzeWhwbjIxQWxueW9WbjQ2RnA5UDZzU0ZpeWpXZzlsaklpZEpWWjF5VzAwOGJFZGVJODJITW1SOHBCeVppREhhSDdfekhfM1E?oc=5",
+          "publisher": "Moneycontrol.com",
+          "published": "Tue, 06 Oct 2026 07:00:00 GMT",
+          "published_date": "2026-10-06",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.6,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.6
+        },
+        {
+          "title": "Reliance Industries Share Price rise and valuation view - Univest",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd0RCeVhwZzRYdzVfQzdjeHpzVElwQlhWaEszTjZqY1l2UDhVN1NxY0dQVjc1MlE0ai1DX3BScjRIWjdkbXBMMEthTTVkRS1ZSFY2YjFCbG5IUC13UVZnMGtqOEcyekNveEpOT1hYWUw5WGdxMHRZYXNrd2VraUJESW9GajljeWs?oc=5",
+          "publisher": "Univest",
+          "published": "Thu, 26 Nov 2026 05:52:24 GMT",
+          "published_date": "2026-11-26",
+          "label": "positive",
+          "confidence": 0.85,
+          "positive_score": 0.5,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.5
+        },
+        {
+          "title": "Reliance Industries gets 25-year approval to lay overhead transmission line in Gujarat - CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZ1NXOWQ0OWR2R1NTd210bjhPWjJSZzF2X3h2LXR4ck1YdDBsRFdGU2sya3ZhUzM3aWRpMy1ZUzdfTlRleEJKM0gwSlBiNXF2dmF3emNKY1JKdzE4X2I0ZDNXU3Y2cjVSdGlDMGlmUDMzcnQ1bDhjcDR0aHdkOHJjOGQzQ21QYjctSWFJY3hGSlIzYm9BVVBhRXZuM2NiNHBJT3NudUNMeHBtcENFTGJFME9YaG1SbFNaRjY2TG9ZSGdQLTk4U2hkSjBCTHZvajN3eUpsSDFMRkRoN3JwdW1BYzBn0gHnAUFVX3lxTFBYOUlUYWxJUWFzSzZ2bXcxWGdLU29ldEVhT1piZUtydUxWNnJ3SlEzTktjRHVtTjFjdnc1YWtGTzkxekROLUU5RFRVd0hyc3BBYU1WS2lPeWVhS1FPZUhLaThwWGxXV3kzZ1lxRnZHSjZGR1FGTEg4SzlsYldtQVpnYmVDRlBQWUlDQUJXbjIweVpiX1RTb1UtcWdFZ01FNnRuMndnREdKTi14TWhRbk1BSGdyWW9zZXd2WjQyLUdoaXEzNE1HaUliYXQwZ3huQlFFTFRMX1IyNmtnSXNKcE1RcDVNMGdBSQ?oc=5",
+          "publisher": "CNBC TV18",
+          "published": "Thu, 12 Nov 2026 08:00:00 GMT",
+          "published_date": "2026-11-12",
+          "label": "neutral",
+          "confidence": 0.8,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.2,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "India's Reliance plans $4.6 billion coal-to-gas project, document shows - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWW5tUGVKQ1BTSjV5REE0LUhyUTZWVDljNVJ6RWh2VXJVUGVzSHpfY1BVRHJyREtCZGFSbWtyM3dBS19NUHNUWWQyMHUtN1NmZXlFRTBkaTZoT3JMcW1zelY4MXlFVDd1T3dsRm11emw2ZTRfLXBmeVlncVhIbGoyMXRlVTl0UmRIYnFCakVXWkRDc1VYSGpnS28tT3ZtYTExb3FMdXMxSGx4VlQtaUliTUdzd2V2UnNQa0VVNjVrV3drcjhYY1dnUDM5Zw?oc=5",
+          "publisher": "Reuters",
+          "published": "Thu, 12 Nov 2026 08:00:00 GMT",
+          "published_date": "2026-11-12",
+          "label": "neutral",
+          "confidence": 0.8,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.2,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Reliance plans $4.6 billion coal gasification project in Andhra Pradesh - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLVFfTENhQWh1T0J4aV9CZUFTeWhyb29CV1ktSGNmLVZWTkM4RHVXS05NNTNoU3c3TlZEaW9RV3diZXFYQnRjNW1OYVpuNTg5ZTRwdm5EOTdOQlhSeTBZN0RCWlQ3WHNIUXBQNFFoeEhzRFgtUDIwM0FXNFYzUWozMWlyQnh3SmFmWG1UUHVyX2ZHSUYwT3FhRmdURC1uUkZPVXBRQTNua3VGSW85QTY5RmxrWWVodndtT2JIQVhyYWxVbFlHQ19BZ0N1RXpYNXJwZEpFeHhB0gHbAUFVX3lxTE9Pd0J4Ul9DaFNqX29vQ1VLbnFCdEF5V0FOdnp5ZU5NTmx5ODh1bElzQXJxQUZlbDJkeWRzV0JNeFdBcndaX2tiVGppV3oyRy11QXpWSlNXb1M5b3VpeXZSTDJXclVZN09xWVNNN3lHRTc4SlNYd044RzJLdDdUbldjZ0hlU0c4QnlkOWVXLUxWX0JTdDBibHNmelQ5RVlBNHBueWYzMGJmanoybUU5aGRvczBHaGJyZ1c1X1h1bVc4VTJ5a2F4UEpPcmtWTUU5NlFrNzNCdEdCbktpcw?oc=5",
+          "publisher": "Business Standard",
+          "published": "Thu, 12 Nov 2026 08:00:00 GMT",
+          "published_date": "2026-11-12",
+          "label": "neutral",
+          "confidence": 0.8,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.2,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Indian billionaire Mukesh Ambani's Reliance faces water checks after second unsafe Bisleri sample - Billionaires.Africa",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdHFrWTBqZjktQ0o2dUk5b2I4d28wSFpCRGlfSldWOWd4dGVQNVhrVmhFUzU2Z2dQVnRDUnYwUEI2dFE0SllOVUg2Y3NsNlo0Wm05RzNjSkpaWGh0a3RYYTVtUUFoUVV1TlhRMnJEY1NaOWJBZGI4b3lIeV9uWXMtT1JINVh2aUZ2VGJXZ1B5X1BvTWNzbHBtU2l1eFBTS1VvU25meHMxblRndUVfdmYtSGtrYk1hSjFCNlpiWVNEZGJYU2FPZTlORUNBTGY3NFZRTDU5UmlwOA?oc=5",
+          "publisher": "Billionaires.Africa",
+          "published": "Sun, 29 Nov 2026 23:43:27 GMT",
+          "published_date": "2026-11-29",
+          "label": "negative",
+          "confidence": 0.85,
+          "positive_score": 0.0,
+          "negative_score": 0.7,
+          "neutral_score": 0.0,
+          "sentiment_score": -0.7
+        },
+        {
+          "title": "Weekly Review: Reliance Industries, HDFC Bank and TCS Record Significant Market Cap Gains Despite Market Decline - Hindusthan Samachar English",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWW9pYlpvbGhpekprZTJMOEViUHk0TmhvSHJxM0txcTdUMk9BRWxPdkVmM2l0ZGttTEs5S0JvdmYyN1VzZEpRaUdPZnBZcWxVTWs3UGt5MDRMdFVNS3o1OHVsN1pTSWNtS2lkb3VaamxVQ3Y1X211UzVVV1RoVVpNTGRkbnZLU1poNE1ZTF9zWQ?oc=5",
+          "publisher": "Hindusthan Samachar English",
+          "published": "Sun, 29 Nov 2026 14:09:54 GMT",
+          "published_date": "2026-11-29",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.7,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.7
+        },
+        {
+          "title": "Anant Ambani completes 21-km Govardhan pilgrimage, Reliance announces Rs 18 crore for Braj - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcjkzb05tMEJERk5CQmR0UlQ1QW9KSllmaVduMV9aLWhWNHB1RXJJdUlVWGhLRURPdkU3dWRIQzROY2pTV1FsYmFBcWdxZkNhT2dva0xZcldMeE1sTDhPT3pZVEFieTVMaVBBYWdRbUtSVDIyenF6blljOWs4NU5kNG5oTldqMVBiOVV4dHVkNmw1RUhRNWpfNFZzUV9aN2R5TDlpX3pmOHFVYnpadzBlQkRob2I3SUhOQXYwNFpCbUFsQjJ0OTZJbGZGdUFUdWxzUDZYd3lOanREYlE?oc=5",
+          "publisher": "Moneycontrol.com",
+          "published": "Sat, 28 Nov 2026 18:01:36 GMT",
+          "published_date": "2026-11-28",
+          "label": "positive",
+          "confidence": 0.8,
+          "positive_score": 0.4,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.4
+        },
+        {
+          "title": "Reliance Industries (NSEI:RELIANCE) Stock May Be Fully Priced On Earnings - Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRlhXRlZ5bXFnWllJcVgyUW9rQTlvYkM4VUdxa01UcWp1MVo5NlVRN0REeWpsd294ZkJoTFB4SlIxOGIwUk1VUnFOYkhHbUl4VzRLZWM1SkVsY0hHWktlbEhKcDhpY0xXSHp5VGlBR25ZbnNKbkt6QUJuWVFiSmlIU3BxY1VtdGxaS0I5WHdjelRCQ09RT0YxQnJpM2tIblBYT1dOYWtpZElBMW92Sk1YdVlSX3JIeHE3d2F4Q2hMZXR3T2tqbWhYZm53ZjNwLTJnR1dzLThseFRTZUpK0gHiAUFVX3lxTE1RMnZfaVBVR043MTJkemFkZEw3VUFqYlc3eFJ5Vl9ERXdiVjBrb3VfQ0hFVmZlQjF4MWhsOFNLOHhZV3RFN0JSc3NhNlVYTURaQzdqTFBWTlNJZVpqVTNGRm1JWjVsd1o0dW9wZzFmOEJCSEE4SjJrZ0pXLVBTRi02WTUyVjZfbXdDVFpYWWJZblE3OEhSdUhwU2U5NUpFelhyRG9BX1JPUVVpWXhONkxSUW14bHBjVlRGMGRtWldzVWNzVV90YkJzUEdyTTY3dzE2NVhwYlNneUNSM1hZbDdJbHc?oc=5",
+          "publisher": "Simply Wall St",
+          "published": "Sat, 28 Nov 2026 14:10:56 GMT",
+          "published_date": "2026-11-28",
+          "label": "neutral",
+          "confidence": 0.8,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.2,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Reliance Industries Ltd (Derivatives) Price (RELIANCE/USD) Today | Live Price, Market Cap & Chart - Binance",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwNmM1ZFJzTHVhUDJtR2pWV3liQTFCX24tTkY3NVp4eGsxM1VCRDU2WGYxa09wZFhSS3l2ZlJWVnNiNGMzeUwxNGw0LW41NFo0MXNqWWJXcUs4N3pSMjg1WGFxT2hNT3BFT1NWc1dsbjR6blBOb2hB?oc=5",
+          "publisher": "Binance",
+          "published": "Sat, 28 Nov 2026 03:12:00 GMT",
+          "published_date": "2026-11-28",
+          "label": "neutral",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.1,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Weekly Recap: Coal-to-gas investment pledge and positive RELIANCE outlook - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTHllLVhQRldxdU5LeXdJYmJ3SDdQOUFOOEJ3UWlJdzZIQUY5cUxEMlk1QTBIMDhUWVlUVnhPeTZFQVh1SVEySVY5T295Tl9QdWpzYnBrbk5VQkVsMUI4c3J5Z1FpTi0xeHVZTzQ2eTFaUmNKZFlSdm9FY0VpemEwMHVFdTdMZXVOZ3JBcGl5THBFazBmLWxZbldLSlJnMXVpQU9HZmVydGNiUnpkOVA5a2daVUNwblZvalJnMVBOQnZzY0FwbWQxdUNsVm94UUE?oc=5",
+          "publisher": "TradingView",
+          "published": "Mon, 30 Nov 2026 01:00:00 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "Reliance Industries promoter group buys 14.27 lakh shares worth ₹194 crore - CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMUpQbFRNdWhYNEVkQ3ZiZUxmNXdsQTRrcnRmeXFUUk5DR0VTM1Y5NWJ6V1A0cDNuclNtOHJUNjJsWkNsSG1UZEV3cEJwdDVUaGhhaUxnNHRnb0pDVTFFZDdhSGYwS3haSlprTXZ1bXBvR3FEUnUwZ3JPT1RIanZvS1ZoU2IwdmpjSGZ3QWlxQWJRVDhxOXZJU2hQRC0zaTJoQWt6Sjl1UDBnVGc1cW1CcF9SdDdUNmFQZjhfOGk5UUZyWTVldHB6RmdHUFhwRXJ4Z3RNRGNzb9IB3AFBVV95cUxQYlpLbFRocG12dzBNb3FISlEtczdJY0t4dk1NYjRuSEo2OHlOZjB2bklGTmEtQVFQZDBkUHJUNUxFdnAydUlKN1J1cElmcmZyOHZGbS1UclMtc3VtZjBBRDRqOEZtTWpGV0ljX1lYaUxkeXBlWFdaSWdqWjE0YkVxVV8wdHJib29LMERrVDdJc0JXanRzLVBKMHpxVXo4RWE3RzVBeFVacDZVQkY4Tm5CT3lLdVJtZ0pOVXZIOGs0azJEMWg1QVpLRzgxS1pPTlVnUWF6VXl4Qk1uMVBB?oc=5",
+          "publisher": "CNBC TV18",
+          "published": "Mon, 23 Nov 2026 16:36:02 GMT",
+          "published_date": "2026-11-23",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.6,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.6
+        },
+        {
+          "title": "Reliance Industries shares jump nearly 12% after record Q2 results; top Nifty gainer, biggest index contributor - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQU2IxZFp2SXB5LVpkOElMdjZtckM1VmFaZTlpckNMNlhDd29SVHNUU0V4OFU0RTZHWXVzalJaYXREeVE1V05yOGpETFk1aGhqOE91bWc5SkdUYlJ6NG1HYVdFektOZzdZVjVLSUpGaC1zSjc0X3g3T3JBYVVaYWNJUzk1Wi1HNGRFRTdlaWh3NjdwTThBSHRZV0NkSlBXX3FFS09WTHRkMDZTY1U1VTloTzVGRFRmRHp3LVlINlUzV2RpN0VpLUM2Ung4TlZCVXRhWDY4Q3FYTWV4dWdJU1lLbi1HVVJSbjFiMU8tZ1F1S2NjVWp5THV1NUF1Y3NuNEE?oc=5",
+          "publisher": "Moneycontrol.com",
+          "published": "Mon, 02 Nov 2026 08:00:00 GMT",
+          "published_date": "2026-11-02",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "Reliance Industries stock outlook bullish on strong O2C earnings, steady Jio growth; check target prices,... - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNZWI0b19qODB1VWxVZE5vZUtUYTI2QWJiWm1lOTEtUWNiR2ZjbGFlbDkxenRvZm8zR21vUl95YVBSY1RPUkxfbGZ3Y1hUaVdrZUxJN1EyTXNBQnRIcE1jQjRYY2J5UTFDcVNYaVl3amdUbkx0NTlVVXRjczhRZHBUZFJPajlBWEZPNnBMMU9GZjJwV1RRcWJfWU5qZHp5SVNrN0NlVEJwRUs2OXhELWtLUFBVVWpHOVpFMzgybHNoLVFFU2RfekxGUVRERmFZUmk2SlhIV2thSFVIekRXbzluX1Nral8xdXFYd3VHME9oTU4xcXlMSVJBU2Y1d2NxcGdzUWdaLdIBigJBVV95cUxNbDdyTGYzeDJxRmNOLThKWXNBYURRVlNtY0JVWTRnLUJDNlN5RVVjWUdsbmZreGF0TFVhaHVXVzNqdjJldjBiZzZRckJDX1RmYllUZ0tqLThLT0ozbXBRZUVYOFNiU01meUJGM19XdU9UeklrOWZBVmZqdnQ2VXpSOE5SdkhpcHFSTmN3QWh0SGp0RkNJcTlnQzJNMG9CRUlXMzgybkJ2N3NsZU9WZkZCaWZ1VmtRS2l3d3BjR0xjUFd2MkdrMlhpRGNpU0x5alJKOUl3N1FWWHptTHg5ZWpkc3RqUngwLUw2aVBVYXZWekVFaG9lb0M4a1FyMU1lV3ZVUnAtMDVQM0UzZw?oc=5",
+          "publisher": "Moneycontrol.com",
+          "published": "Mon, 02 Nov 2026 08:00:00 GMT",
+          "published_date": "2026-11-02",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.7,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.7
+        },
+        {
+          "title": "Reliance Industries Promoters Buy 4.26 Lakh Shares as Stock Rebounds Nearly 14% in a Month - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQnhERFRHTmt4bVAwRDlDUTYtMWVIeFRkekNMWmpGbjRWWWE1Nng1RVhPM1p2czRoam04WnZNenJqc1F0UFJSdU9NdXFVdXV3Mk1JNG05aDFVbGNkR215OEZ1czlGV09xVmpZTkg1eUM4WmE0SWtfSEdqbDVyczRUYXl5WE9ydU04Wk9pOFpR?oc=5",
+          "publisher": "Kotak Neo",
+          "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+          "published_date": "2026-11-20",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.6,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.6
+        },
+        {
+          "title": "Ambani Taps Massive Reliance Workforce to Boost Jio’s Record IPO - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHJVM0JqR0VxS0ZRSVctUlBNRmdrZGN1UDdZX1ZncGctQlRnQXNGVEp6WE5vY2hTWG03LTVtNW1xWVM3VUEwYzdFUHMwY2dVOWpZNnZ1NDgzVlJmNkxhMFJvY3ZGdXprYV9ISUplQmcxWC0ySHdtYjFNbTJKakRhTXVDS1cwS3dENXJsMEZQZ1I5YzhRQy05enlmNmN2bTllSndXNFZMODZsNjJfWWxPaTl6Q1FSUQ?oc=5",
+          "publisher": "Bloomberg.com",
+          "published": "Fri, 16 Oct 2026 07:00:00 GMT",
+          "published_date": "2026-10-16",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.7,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.7
+        },
+        {
+          "title": "Ambani's Reliance breaks silence on Musk, says Jio awaits same clearances as Starlink - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNXZBZ1J0X3R5QlJjcFQ1MzlNRkVQNHRVRUd4RW1pWnBYNk1aelYwcVdaR1ZaQWJBLVhtVENYSm1nQm5QSzRrQlU0QWMxbnE2TkRuQmlVTWJOX3JYY3JLR3FpeFBudVRsQ3hTTDMtbllJbTF0QjZ5bGZ6VWdIVXdFNFBtMFI4R2Nnd2UtYzNTZkpTMGpJUi1jVzZQMDZoVlNLazYtd25wUi00ZUZERjZudFFRUVU4VkFHTXVnTE5Jd1NpenAydkpFdGpqbUxPUQ?oc=5",
+          "publisher": "Reuters",
+          "published": "Fri, 16 Oct 2026 07:00:00 GMT",
+          "published_date": "2026-10-16",
+          "label": "neutral",
+          "confidence": 0.8,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.2,
+          "sentiment_score": 0.0
+        }
+      ],
+      "methodology_note": "Groq openai/gpt-oss-20b classifies the tone of public news headlines and summaries. Scores are model-generated text assessments, not calibrated probabilities, stock-return forecasts, recommendations, or investment advice."
+    },
+    "hdfc_bank": {
+      "slug": "hdfc_bank",
+      "company": "HDFC Bank",
+      "query": "HDFC Bank",
+      "model": "openai/gpt-oss-20b",
+      "source": "Google News RSS",
+      "article_count": 20,
+      "failed_article_count": 0,
+      "sentiment_score": 0.12,
+      "sentiment_label": "positive",
+      "counts": {
+        "positive": 6,
+        "negative": 2,
+        "neutral": 12
+      },
+      "trend": [
+        {
+          "date": "2026-10-06",
+          "sentiment_score": 0.0,
+          "article_count": 1
+        },
+        {
+          "date": "2026-11-26",
+          "sentiment_score": -0.05,
+          "article_count": 2
+        },
+        {
+          "date": "2026-11-27",
+          "sentiment_score": 0.025,
+          "article_count": 4
+        },
+        {
+          "date": "2026-11-28",
+          "sentiment_score": 0.0,
+          "article_count": 3
+        },
+        {
+          "date": "2026-11-29",
+          "sentiment_score": 0.1,
+          "article_count": 6
+        },
+        {
+          "date": "2026-11-30",
+          "sentiment_score": 0.45,
+          "article_count": 4
+        }
+      ],
+      "articles": [
+        {
+          "title": "HDFC Bank may see 9 senior executives superannuate through 2030 - bfsi.economictimes.indiatimes.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNjdXblJRaEdaaDNkV1o4TkVOejEwWDZlZkxxU3lGZWtENWlzbjVPQ284M3FQa01NZEN5MTQ4LWh4ZEZWS0JjVWprN0hQXzl2S0lzS0c1NGRjQlpaNTdOdkdwLWthbXZSOUZ2Z1N2cjYwMmFjRGJVVHNYOWRPckttS05Kdk9WWVZYQUNMb0lBRkJLbGVxMWp0Mk5LdkVZOEhXVUtzYzNpamtJNTRZdllqa1ZtVGtLOGhaek1TaHQzczg5d9IBxwFBVV95cUxNbElJcEF5VmlpcVY5U0wzdlpJZkRmSXpZaU94Q2sxZ1VfbXhqbWRCeGlZNW1wbmFHX2xIOTZVSVNCZGRrVzRVTFBEWFR1REFSM3RyQjU0VW1OUk91UXp4cEszRHZGUFlYUVFlNFRRVkFfdHpLc2FkVlJxOHUtOHNPZm9faVRuYmt6MGJLUGhBNGp0WnRXY0dRdm9ONnBrbUxaYVl1Unh3bnVZcXQ4eC1VLVZ2RTNiSGhyYzdpdWw5SlJjQXg4TkZn?oc=5",
+          "publisher": "bfsi.economictimes.indiatimes.com",
+          "published": "Tue, 06 Oct 2026 07:00:00 GMT",
+          "published_date": "2026-10-06",
+          "label": "neutral",
+          "confidence": 0.85,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.15,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Subvention fraud: SC orders HDFC, ICICI Bank to sanction prosecution - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOejZkbi1jSl9FOWlVRWFvUTVrenpqQXlrbnNTbTU0TFBGZzh3N0hZY2lWcVBNeXd6ZFUycmtack9GTVNPZ0dDTGNJLTdQaS1yaUVFX0tvZXVDQVJyZy1yaW9IV0RqMGh4TzdsRmVHVEhfVWVWWG9ETnVudTY3TS1iem9adTRTRFlLU0dhQ1hlM2tVeUd2WTdBTC15UXlwTXU3YWFMWUZWaGpNN3h6dUZTeW5RclRERkppeHJEdHR3QjdpZmNiOE12QWRMUHhIQ3NnOUFRbk1fdExMMTDSAeABQVVfeXFMTlgzaVMzRFpRRnBuVHpZa2drMXdXUFdVT2dndEY5QXFCRDJON0VVeVNwbTZlemN6TTRuV09zRS1KUVNFZVZfYmVoVGcwTkNCVTh6c1Z4V3IzQm5uVEZxWWZrdFJKanRfLUxnTmdXYU5XczVieTBIUTFvVkNvUkxkZXNOVG9XVTk3aTRLMm96UXFtZVU0X2xBTV85WjY0NGUyQWE4TF9PWGcxRjAya0NsRTZuSlNIM1NzQVFOVEFFQWwyT0Mxa3pIa0ZUX2hsMWN5a2RFWU5adDhFU0xZOXAwLVc?oc=5",
+          "publisher": "Business Standard",
+          "published": "Thu, 26 Nov 2026 14:36:13 GMT",
+          "published_date": "2026-11-26",
+          "label": "negative",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.7,
+          "neutral_score": 0.0,
+          "sentiment_score": -0.7
+        },
+        {
+          "title": "HDFC Bank vaults 30% from Oct low; surpasses Airtel in market cap ranking - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWEMyaE5fV1JHZmlCQUhhUW9xdW5EbGpfRnhTYkt3bW1xaEFaT1BxN1FtUmRLRU0wREs1Q1cwczlOMmxZaVQxZXdsUXQtb1JJRDZ0WjFFY0JwejJqWGlKeEMyTlpEV3dRdktwTFIwMS1sSGpmYmxId0YxVklhWFRxWUVqeGJkZ21sdFRJci1xNmYzb1gtLTBqWTN6SW40Mk12aVRWWmVtY2FWeGo1S3dLeVR4cHZfZFpLemFLa2QwQWttb0FJVGJyamVYYkZZYnJZWS0yTGdMbVBnZUhsSGVuZ3o5LUd4ZjdpdXdkRU1ua3luUdIB9wFBVV95cUxQeGh0Sk9XX25INGx5bHU2OVpzTmo0dnVjQTBCMm53bjVNQjhWTnZCZm5DWFpNMEdpSHdGbWJ0YU9YbEx1d0t3ZFRzVkl3QWhZMF9CekpmcWhiM1NkdWpWXzVrbF9oZjVta1k3Mk5UbmxRQnZ2SDRzTnNPdk5qT210QUVWTmdYSld4bFYtWFlBWTV4ZzJWOTlJOHhoeXRxb2JwZU1WTTFjRWVfZ2FPSlJtdzlvSkRNOHpfMXlsRmdVUUVJckcwT241UFhfTWtUZGpaM0x6LThIS0RqUU1qZW5raVhkbEgxeG1OSmFqX1ZqXzZUOWpSMER3?oc=5",
+          "publisher": "Business Standard",
+          "published": "Thu, 26 Nov 2026 06:18:34 GMT",
+          "published_date": "2026-11-26",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.6,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.6
+        },
+        {
+          "title": "TCS, Infosys, HDFC Bank rethink how they measure learning investments - ETHRWorld.com",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcVplUG5tNGJ5bWhIb29LQlpqYlJMMWstT2R0QTM1V2RPS3pZUDIwZFhCOW5ybmVGcUpueWdJd0d3TkxtV2JkZzExRTVxU1ppZkNJdURhZ3dPaUhmcHVHZk9NSWkwSFY5UElCMm41RUdCTkRMNC01UFJYZ0Q3Y3VsNU1qdXBHaEE4aUROTEZuZzRTU01OY2c1SjZtZWVNRkNZeUhIUHFwWnFiWEJEOEJ1bTQybUZ0MWIyRFVVeUxLOGg5NGplSlZZUVdhZzRMcGEwUnVzUEp6Y25hN3fSAeABQVVfeXFMTkV2M2IwTk5TMm44YVV4WENYNW14YWVBUzRfd2NoSmpieDFjU3Y4NmdPRE9KRF82OGE3NzZqc0lXTUFLNmFXc1ZnU0tpT2tsSTNvYmtmNldDMUpyeXkzdTdKcGJUTXlkSDdjZTVoWmlkSmdsOGlDb09YM1BEZ2hIeFo1NEFYWmhDN2lQbkdmR0xXMkowODBGemNZUlpCR1hoLXZKbnRJVDI0RTBCNC0yWjVUcGpybjJ0VzZPQzVDVXFMYjdHTzdJUFN4SWUxMlZ5YURBZml4NU1pTklFbnBuY0M?oc=5",
+          "publisher": "ETHRWorld.com",
+          "published": "Sun, 29 Nov 2026 23:30:00 GMT",
+          "published_date": "2026-11-29",
+          "label": "neutral",
+          "confidence": 0.8,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.2,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Indian Banking Sector Rally Draws Strength From Foreign Inflows - Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVThldVJFWTdjYnBrdGxCaUlqckJ4Uy1lVTFHV1RtdDdrVXJZZ01jMi1qYzh0c3gtQkd2a0tZeDJKbWxOTGw0RlpzWlh1UjRucWJBRkRxd2pOeU1KOW5FZUV6Rkc3WDB4VGVtUHBzVXA2LWtER2d3eDR3Y0tDem8td3ZySE91dFhYdVRjRTdRVU83czMtTUE4OE9zbExoUkFNaGdSYUZnVlotZkxT?oc=5",
+          "publisher": "Multibagg AI",
+          "published": "Sun, 29 Nov 2026 21:26:01 GMT",
+          "published_date": "2026-11-29",
+          "label": "positive",
+          "confidence": 0.85,
+          "positive_score": 0.6,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.6
+        },
+        {
+          "title": "IDFC FIRST Bank vs HDFC Bank vs Axis Bank: Which bank offers a better home loan rate? Check here - India TV News",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcU1WOFR3MGpfMGJnckg3cVRfejFyTlZPS0dteno2WDlBc29CVmhfTDJINHhjNU9HejBoU1p1SS1ISEpuVl9GUS16ajh6dFdCTXhHd01GTGMtRHdDdHkzby1hamxoVXRFMWNyTTRjeEt0WFBLbnpxZWhGVThrdk0tQVYwcXRvLUhQV3B2WFIzREV6cTRGbXNCTXY3OE13QTdrN3YwdnhYUDBEaDYtei12cHZKcDBPRzVOODI1Rlp6b21VWS1jNzdvX3RiTmlaYklMVXFRRWg2TDA4VVA0YXd6YnhYcHpCQkpSZUVpLXdGS0UxNmxNOWdfbWlHSdIBgAJBVV95cUxQRnY4Rl9EZWEzWWZuSGtrLVhEOTQ5TzdFaUFnWW1DVEl2LVhkMTNQN1BNTjBtclpXN3I5dkZCRDMydE1tTS0wNDdNYldYQklKaEdsbjhzNmx3clBxWEhpY0YzZWZvSURuOVNvUEVZVWpRbnY3N1dSNGdHdGF0RHJqaVcwS2tSaG1acXQyU2tFbFFoVTlYX3plSlVIdDZwWkdpMWJRNS1wbnVwcnVRSWpIOVZ5dFVGclZpS2E0TGpNT2prNl9pMGJjV0hSekJpTS1BN0FrT2JCOGtNaHlydnJaV196N0NzempERVhwbnowZmk1Z2Z4dWdSdV9hMEdSTGoz?oc=5",
+          "publisher": "India TV News",
+          "published": "Sun, 29 Nov 2026 14:30:59 GMT",
+          "published_date": "2026-11-29",
+          "label": "neutral",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.1,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "SCSS vs Bank FD: Compare 8.2% returns with HDFC, ICICI and Axis Bank senior citizen FD rates for retirement income - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNc0VaSGFCWkFCVTBYN3ZsaU40aGJqSmdXRDI1Zy1fb2xLYjg2S3BnWmhHa0ljcVZERF9uV1NneHpfaHhfZmIwbmJqVkNWeHpWbjZrTWNjNUVMVVVBU2pETXJTTGhlckJOWGFtMkdwMWhEeVZVckFja3F5azVGbnRFV1Q4NzFKNW9zOVgyTkdLVWk1YVBhVS1BeG5ORWs1U1ljU2piSVRLR2pRUFZLSFZjX0pCN1NZeFhQaGhHYVJZeENPSDBLQmszUVNWT25lcG9qSV9YeHZRNS1lOGpsMV9ZWDNmS1d1QmZPem11d0FncmhrMWNNVlZRRmZ4N2tnTko0cHpGTUZ3VWdHamPSAZACQVVfeXFMTndRRm1xZjF2czdQVV9ndUxoX1ZVQ1V1RXN3LU8tbUc3b3NrdXF1RHlXUUg3N3VJYW5MUld4ak1YRl9MZEItYmhQMXpqTF9xNEF1Q0hXa3ZjUFhEVVphVU1Jam00RXIyTEdXTkxuRzYyZzkzSk5KRVhNNnI1RUdKOG9KdjAwa21qSWdFLU5lQUtjc3RSOG5SLWxYakZ6ak54bTF3c3JqODZ0amZJUXZ4dXFOaVgzeTYydHkwTGJGQ050a0FISjhNVk9GTGhqNW5XSEpNNGYzRmI1LUROMC1PNGFCU1NoNFNQYWlSUGxsdUhXdGU4VHlDTVdTVmhtZW5xM3RBQVhzaGRHN0ttTDF4S28?oc=5",
+          "publisher": "Livemint",
+          "published": "Sun, 29 Nov 2026 10:07:33 GMT",
+          "published_date": "2026-11-29",
+          "label": "neutral",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.1,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "HDFC Bank To Stop UPI SMS Alerts Up To Rs 500 From Jan 2027 - Sarkaritel.com",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNENGZG5mLTVnRHlSMU9lb3JuVDdma2gxaVJnYXItTU5fSXVoc1F3SktxLWgwTkdGMGNNa0E5U3hLSTJrT0JsbmdlRUItSEJoRC04MnYtZksxLXRfQ3ZVM19sellIbU5yeW5XTFR4eVN5N2wxd1RpV25WeUVyUTNHU1ZyRQ?oc=5",
+          "publisher": "Sarkaritel.com",
+          "published": "Sun, 29 Nov 2026 07:23:21 GMT",
+          "published_date": "2026-11-29",
+          "label": "neutral",
+          "confidence": 0.85,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.15,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Bank holidays next week: SBI, HDFC branches will be closed these three days from 30 Nov-6 Dec. Check RBI calendar - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOT0VfaFh4VDJ6V0JUWGJwUFJFU09SbkdqTUowY3BMSzZxSV93SFEzWHVOZFlJMDZKdVYwZ3NUT0tHS1J4bGtCdE1RZk9lNV85MDNwaFdnREc5V0JyRTRBeGhYWnVLakxCQjdhT2dnRlBXZXNwYS1HbDZKYUpTTm1MbjVqM3lhNjNLY3ZZVVI3ZHRUdXU3VXNlZ055V3RFVlpVOVhQUG5OMUdOV2M3NWxJd0JiX3VPSlk1V0RKVzBXY3JsbFI0d1pvZFY2aWk1WHlLUGRxb2RrdGF4LTcxQXNFX0g0TnlVX1EyQmJrZXc1M3B5bWF1VXNHQlk4b2NsSUFK0gGGAkFVX3lxTE13OTBUSnR4VjVsTGZMclJkZFRnYTQ5QXB0RGxwRFJDZ0lPaDNpWmhDa01lQlcxeHFTblVNOWZZZVptQzhzVVlmNW5OMkpvaW9zREluSFZfNkNEOWY1LXdEMjJJN1pwY2dZZl9Calgza1hiVE0taEZkRW84MHVqaHg0ZXE1RVZkMi15SUVmempzWWdBRlZhWldnZmh5SG4xS3JTcmMzVHlpOVFKVlc1ZDcteGFMRFlGVDVWbkZqMzBCb3B6SDQzczlndlpSVGRDOXl2a2d0T0wyRXBjRVJpTk1kbXRNVTR4bVNQNWIzSG5HbEpuTEFhalNEaGdBY1pUTnFwTDZfanc?oc=5",
+          "publisher": "Livemint",
+          "published": "Sun, 29 Nov 2026 02:09:15 GMT",
+          "published_date": "2026-11-29",
+          "label": "neutral",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.1,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Senior citizen FD rates: Suryoday Bank offers 8.5% on five-year FDs; compare SBI, HDFC and other banks - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOanhVRXR6R2hPNWoxTFFYN1k0SF9LbURhdVN1Mkg4SDN6WmIxZ3czOHZNT0xvX29LZEx4WG5pWFllbVZvRnJRQUYtY3ZwbWhNZjllV2lQRmR6TVo0TmFlcVh1RWkyS25kR3FqcExnT0F0RG54Y0xDdlNWNkEyS1U4aXNGWnp1MUdkT2pqcXgzZGtnR1QtTEYtZ1ZMUThKSXRiajlqbTFXeXJKV2k2RklBYXl4UV9mVEduU3VjRVhGazlJbk0wSmFGUVByVXhkNEIyRnpnZS1OOW0xZ1dxMmlPOFRHOF9BRzBza20ydGhRTGJlNGZMdHl6YVd30gH_AUFVX3lxTE0zanhjdTgyTXgxTV9yRnFJTHZ4T2JIMWZmQS1mZ0tkSkkxMjhuejEtajhtUTJ3bkR6T2pXeEhrOXdkYlNSMG8xRTIxakhmT0dwQ1lWUkJ2VVRKSjNkRF9ldUE1Q0wwdkxBUXZmc1gzUUpSdnd0ako2VXdrQU5uaHI1YVpkU1BNcml0Y3dzYV9YbExSWmdiV3ZyUVVJY0lpbzJjcXJTTFZ6TmY1aE5KV1g4Z0MzVU5hb1hRRFd6ZUlUUmNyRGNvM3hHYjU4UTY0MGxOaF9jR25VQ1QyT0J3TFEzUVNrbk9hX3BHV0tGb0F1ejNkdGQ2WUc2dkZhMjM4VQ?oc=5",
+          "publisher": "Livemint",
+          "published": "Sat, 28 Nov 2026 12:39:31 GMT",
+          "published_date": "2026-11-28",
+          "label": "neutral",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.1,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "HDFC Bank to Stop SMS Alerts for UPI Payments of ₹500 or Less from January 1, 2027 - Connect Gujarat -",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS0NFODF2aDNVZXgzQWJmY3R1VXFLblFCbXFOOG9uVHFjSzUxWWNnektmUEJTQTBRbkZVczdMd3RnTXhjSzBkbHJ3M3BTLWw5ZnhXSmtCYXJ4UWt2Mk95WEFzcHNvLUJiZTdrT1hGWHktWnRYM29fWkJVREt0NUVHa21kSWZ6Y1B4VS1DZUxvaS1ZZENIVy1LTklFY00tTFhqUURkM2w1QkZQdzRzc0RlYWR0SVBTeFBh?oc=5",
+          "publisher": "Connect Gujarat -",
+          "published": "Sat, 28 Nov 2026 10:58:13 GMT",
+          "published_date": "2026-11-28",
+          "label": "neutral",
+          "confidence": 0.85,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.15,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "₹50 lakh HDFC Bank home loan for 20 years: How much EMI will you pay at 8%, 9% and 10% interest? - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOREpvU1hibFJlMU1JT0xFNlFNbkkyTTl1TU8zdDFlTXYtRmEtZTMtdjk4SkZLejlIc013cE9pRXpob0NhUDJhOFlPZkRjeGR6UENnMFZub3JfMkV0clVPV0lteUtqb1RYejM2aVVjNmpDak5vU1RqUVR0NXdoNi0ycHM2djh3VXVlTFJXdmxwZGJydGpzTmdoMXN1Z3cyeW83TUp5NzNpbEZNbExBTFNrOVlvdUdjd0hiRms4RU01aktkaExyVE1pdHJNV1JHVFBuQ3dvbk9heXhrZDY4cTJDV2J4R2RUa2FlZDNqSEZn0gHzAUFVX3lxTFAzU2VvYXVhNjN6d0pYYVdoSWRYelBtazBhTjhoazN2ZEdXQ3o3ZmpTbWIxRHlJMFJZT1FuLU1CVGp3VmRGOGRxb3ZvNmZRU2pnNkc0eDdsQlZfVEFfRllOb0FkRW9hOFpvVURYQkY1SkI1aG85d0NHeUgyYzFXX2ZXX050clVRZFdHaUVCanZjNGlhSnVua2tzcXhKU3lEakZmd3UwMU1IeC1OcndhenE0TTJMOWllX2ExYnRmbGZjSUFQUF9aNmNPRFg3UVpWV1E4OEVKWkFqR2VGdWRFVnZvalhaa0E1MVhOeDM5T1JXTUM1NA?oc=5",
+          "publisher": "Livemint",
+          "published": "Sat, 28 Nov 2026 06:56:45 GMT",
+          "published_date": "2026-11-28",
+          "label": "neutral",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.1,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "HDFC Bank shares: Buy or sell? Up 26% in one month; Bank Nifty major jumps 1.5% ahead of RBI MPC meeting - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOU0ZDOTJVTHpQdGVHYVFtUFlBUkVmdU9Db1ZkTGZxVk5wMmRMbmJHTEptMDBLdUt2dGFFaS1VRG85bkJlWUZUeTFBend1RGVFMDhqV01MVnd2WmxpQ1RCRFVWVTRBSEtCb0tBdmQwc1ctcy15aWVEWkdJOUg3cnd3Tjc0UG1HdDV6R0pxdlRoQjFEaWxLdnpoMkc3YlRJT0V2aDVza2ZOblUwMUJmdjlXVzNzMngyZC0wbm9paklPWHM3cU1CU0NldGRxVjllMHZxbEFjQW1aYUg1YVFsaFZRZ0FqSVRFaUw3ZUxhalkwNTVSeXJIYlRtbkEza0lNQdIBgwJBVV95cUxPZ0FIdUkxZWZJU2JuLVpaamZCaHBVbjZmTVBFRjdsRnFaMDhNRy00NWI2dXlIWDVRbFR4YkRoLUJKcmxrS1Z3bkp2RkY4cUlRRTJscnB5Ukxnb2pZeGYzUVZVUlVWQkVXM0syNEVTUC1oc2VtME1Fc05Uc2tYN1hKa2JzWXB4M3pMdXk0b2ZhUnFoVUsyUXVYM2tpTnIyMU1ybGlxZnFqenMxQ1ZGdDRmTG5ka3h2bzJTaE4wYjZkU3BGdTNVOGt4bGdpZnJra0hWN1d3UGNwOW56S2ZudHpBd2t5R2ZWVVhkMlFPUjd0RnRtRG1IUGgwZEFaUUU3bHJaeFpn?oc=5",
+          "publisher": "Livemint",
+          "published": "Mon, 30 Nov 2026 08:27:39 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.7,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.7
+        },
+        {
+          "title": "Bank holidays in December: SBI, HDFC, ICICI branches to be closed on 17 days this month; Check full RBI calendar here - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUGFZQVNkeEhyRFEyU2ZDLUVGakZlbWFMVFZYdHhhTjdoQ3BWMUNsUUVCNl8ycV9NSy1NOFp1YUVVQzYwNWg4UF9JZTU1UW1RNkdrY0hQb1dkUzVSUHBSNVZWa1Z1TkF4V2xJdF9FdjFSUDBZejQ2QkMxNWZRWGEtZVcxaUtGbjdERWxlQTllU0Z5TnNoY0hyTHhuQTdNZzRqT2M4UnBMRVhVNGtRaUhNTFB1blpoQVpiT2tac2pDMEw3QzBleGdiZE9TR1pTcmVCT3h6TUg1cmMxTUptTGt1SjI3NzhCUnFWNGZRdWlWOU1EeDFoekhiaDY2aHdpeVVD0gGGAkFVX3lxTE9fY0tRcnk1WF9GOW5Qa2VVYjlxb2lNM3FqSGd6Um5vUm5WX1k4eTZtV2ZUZ2JUWS02Ny1SR0RkanhSQUd1V0JYR0Fja2JaaXk0N2FhbXZ6WURtTFpBZ2RLbTRqOS1FQ1hnQWFoMWVWUE43YzZLdXoxemxORktXYTF6Tk9BakE5UmZDdFd6U1ZGSFdUX3hnOE15Z0trN0JIbFl2ZDhYZUc5a05QSTdteDVTYTF3a2xvUFVvZVFPdE9DeGM0US15ZEZsUTlpRENVUEhsWERPeGFkVk01TEkzeXphZlJ5MW1ZOWpaWmpHcVhsVThkbHdSdDF5OFNDUzAyYVJOT2w3alE?oc=5",
+          "publisher": "Livemint",
+          "published": "Mon, 30 Nov 2026 05:21:48 GMT",
+          "published_date": "2026-11-30",
+          "label": "neutral",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.1,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "HDFC Bank shares climbs 1.1% as Bank Nifty rebounds ahead of RBI policy - BusinessLine",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUWd2TmdjM3gyQjlwNmlDd1kxbzlJWTJBZGo0UDBjVzZnSHE3WHJYbmlSdk1fcEVrbXNKOXZKS0ZScjlLeVByT01RRWI3U0ZVcC1KOEtycjM3a2hPMTdCWnlueU04blB3NjJyZnQ5d09Fb2VIdi1naldGT3F3Y0YzTzRjQ1VOeEgxaWlERDNsTnJEdnVCWHkwTFozRl9rZXJRSGgzUzMybFdwcFZCXzk2SE1NSFRFaVpmNnFLNVRlUzY2M09NNmJHWC1ObTZwM0FQdnRuNlBDbGp4ejFsQ1h6LW9B0gHoAUFVX3lxTE8xNXVxSVNDX2dKQXNqTk5jaXplY3NpRV9SRnYweXBUU2VDaFkzRmhjTkt3OUx3R0ZER1g1bUNJTUtZQmJLUlp0aG9yZzhxaFljNGZiWWRGTGhiOHhWWFhwazItWnhIQmVJb1lyS2hOMlQ1T3h3R2xrYjI1UUxTa2ZGNndyTTZwWGQ1bTRKaDIzc0NNT1FFNUItR0o1Ri1xc3dudDRXdmI1OXl2X3Z0MnAxdFBRNTY5Xy1qeno5Z1VrOUVKb2dqdzhrSFIyQVNBMU5qNFF2czNET04xbjJyTzZMMTUxMkd0M1I?oc=5",
+          "publisher": "BusinessLine",
+          "published": "Mon, 30 Nov 2026 05:10:50 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.6,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.6
+        },
+        {
+          "title": "Weekly Recap: Steady loan-deposit growth and $11.5 billion FCNR(B) raise - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeGNUN2VlMkpLektDSnlpMTluTmM3SENaTWZ3NC1aTWNqUUJ1UHdfdHlRMnVraFAxdzNDU2xsMVNIcm1WRW4zemVDRm1DS0VpVWJTa09QN1JKa1Y3VmpRR09Qa3NLdFdpNF9IaWZ5QUQ0ZHNLODNzR0hZSUFXTjFKXzRCRkpreVoxQTcwTVR0ZzFINnN5R2VLRjRNVHQxQWxvVGVQV3UycTFVV2pfY3JrUEJINklTdFd3Uk5vVWMxbGl1cTh3RFUybFdXQQ?oc=5",
+          "publisher": "TradingView",
+          "published": "Mon, 30 Nov 2026 01:00:00 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.85,
+          "positive_score": 0.5,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.5
+        },
+        {
+          "title": "HDFC Bank Limited (HDFCBANK.BO) stock price, news, quote and history - Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GSVR1ekN3QUROc0VST2hNakViUnlEVkluMGpNZXU3MDZ6WFI1UWZsY1FoTkVHSmNxbVZXbnZwR3hmR1VVRzFCZjNhaGI0QnVtWWNsQzNzNkRZVzg?oc=5",
+          "publisher": "Yahoo Finance Singapore",
+          "published": "Fri, 27 Nov 2026 20:46:03 GMT",
+          "published_date": "2026-11-27",
+          "label": "neutral",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.1,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "HDFC Bank to stop SMS alerts for UPI payments up to ₹500 from January 1, 2027 - CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR282Z1JubFVSOGtYZUNOY00zUllpZUtYazliZUNEcGRvWi0xRHNvUmswaWtUSGtVU1VORHlRRzQzbDBRUWFCU1BuMkdRc2VsZExKMzd3TzVPRmdFUVotdnc3ajdBTlFHQXZNWTBENklxTXdGbGxHRlZvR08zVjVBbXdYelJ1WlZTeWR1ZDNJUEFoZnhWUUp5MTJGRHc0VGhMbXIzc3hjWXVJbEVfVU05ZTRsYkxaS1k1d21LVzJvNXZ5czVaU2NnU1pBVlVPdVZSMVgwdXRB0gHbAUFVX3lxTE1oUTltUkdJcDFyeUV4ckxDR0QwSGNTNWtKdndsNW9JeTBteElOQTI2R0NraGhscUpSUHhFcHpNX1VjQUEybVNGbTZUN1NkN2hHaTNWMjRiV3JNTlBuTFhlZlk0R0t6NExiODdaTXBjcGlWdnduZkhOQzgzVXRHMXo2cnViRGVWUzIwYmZQeTR0TW4yNTZDRFZFOGZleHE4TDVzQnVacUE1YW1DOFdfZklnQ3BJUzlGMjllQjl0dGwwY3lwSlJHQ0RVUU10b2VrekNuREFGdEZRVW5tVQ?oc=5",
+          "publisher": "CNBC TV18",
+          "published": "Fri, 27 Nov 2026 13:31:58 GMT",
+          "published_date": "2026-11-27",
+          "label": "neutral",
+          "confidence": 0.85,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.15,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "HDFC Bank Share Price Rallies Nearly 25% in November, Reclaims India's Second-Largest Market Cap Spot - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOVU2UHZZUXdOVjRVSlZEc2psdzhQX1RtZzd0QmtHSHJJMnZKUWRDU0ctYl82aDZZUVczdlVmSmlKNC05S21qTVlGa2tmd0UxRzRBSWpQaC1UakZMSUhjR2FEWFA1ZUtVc1ZUczcyS1o3Y0ZYV0pRbXhUSGJUZkx6bnpTSUxLWnktT0lTdWFQRVRwZ2c1alNfOW1VSUlNV0RJUWlVdDQxb0daRl9vX3RlMkZQN2c0Ym4zTHQ3cm1OVE9CbTJYZmNwaTBnODc?oc=5",
+          "publisher": "Kotak Neo",
+          "published": "Fri, 27 Nov 2026 07:54:14 GMT",
+          "published_date": "2026-11-27",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.7,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.7
+        },
+        {
+          "title": "Stock Markets Decline After 2-Day Rally; IT, HDFC Bank Lag - Rediff MoneyWiz",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWjdyMDRtRlYtcEtRd18tVnFkUzd0NlBKWTJuTzcyR0k5WkNJQ3JWaG9yUjhrS3ZuT3ZyMGt2UEMxSl96YkRocktqY3NTb1dNZ3pGN05SbkN2aW9rSENwcU4xckZLaVBoWXJ1Zm5IVVFhREhzcE9FT2NuSkx3WlhLako3WHZkdzI4VkxNTUJtMDkyaHJYZVFlaWZLU2tGSDFmbDY2U2poTF9Fdkdt0gGyAUFVX3lxTE1UdmN6ZVZxd1k0R0VIb3dCODhsMnNvd0kzdVF4TkkzZGsyMFJHWTctbHlQRDVrU21BcWlrWklLTlh3TWkxSEZPaVlYVGpsWHBVcmNKV0pGV0pZQmxVbDE4N3RhUlFsRk80T1RDNE1lelllWWwwaktyM2lOTWFkZ3M1QWhsUkhLTHZDd3dKQlNIRGZZMUEtbWEzOGpUNnkyLTlHc2hmdmRkRS1mN2YzWVMwMGc?oc=5",
+          "publisher": "Rediff MoneyWiz",
+          "published": "Fri, 27 Nov 2026 04:36:44 GMT",
+          "published_date": "2026-11-27",
+          "label": "negative",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.6,
+          "neutral_score": 0.0,
+          "sentiment_score": -0.6
+        }
+      ],
+      "methodology_note": "Groq openai/gpt-oss-20b classifies the tone of public news headlines and summaries. Scores are model-generated text assessments, not calibrated probabilities, stock-return forecasts, recommendations, or investment advice."
+    },
+    "icici_bank": {
+      "slug": "icici_bank",
+      "company": "ICICI Bank",
+      "query": "ICICI Bank",
+      "model": "openai/gpt-oss-20b",
+      "source": "Google News RSS",
+      "article_count": 20,
+      "failed_article_count": 0,
+      "sentiment_score": -0.005,
+      "sentiment_label": "neutral",
+      "counts": {
+        "positive": 6,
+        "negative": 6,
+        "neutral": 8
+      },
+      "trend": [
+        {
+          "date": "2026-05-18",
+          "sentiment_score": 0.4,
+          "article_count": 1
+        },
+        {
+          "date": "2026-10-01",
+          "sentiment_score": -0.5,
+          "article_count": 1
+        },
+        {
+          "date": "2026-10-03",
+          "sentiment_score": 0.5,
+          "article_count": 1
+        },
+        {
+          "date": "2026-10-17",
+          "sentiment_score": 0.6,
+          "article_count": 1
+        },
+        {
+          "date": "2026-10-29",
+          "sentiment_score": 0.0,
+          "article_count": 1
+        },
+        {
+          "date": "2026-11-06",
+          "sentiment_score": 0.7,
+          "article_count": 1
+        },
+        {
+          "date": "2026-11-11",
+          "sentiment_score": 0.0,
+          "article_count": 1
+        },
+        {
+          "date": "2026-11-26",
+          "sentiment_score": -0.7,
+          "article_count": 2
+        },
+        {
+          "date": "2026-11-28",
+          "sentiment_score": -0.6,
+          "article_count": 2
+        },
+        {
+          "date": "2026-11-29",
+          "sentiment_score": 0.0,
+          "article_count": 2
+        },
+        {
+          "date": "2026-11-30",
+          "sentiment_score": 0.1143,
+          "article_count": 7
+        }
+      ],
+      "articles": [
+        {
+          "title": "6 key ICICI Bank credit card changes from Nov 25, Dec 11 and Dec 15, 2026; check affected cards - Upstox",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQkFBM2pSYjVnc3J3dlZIZm9TYmthZHVybTFFeVV3VkZrblN0c0Rvak1oc2ZVZlNIY3k2NWRmVEJPV01CcUw4X1ZRYVNqdmZ6alN6M1RkS05xaXBPLVh5c19kbHQwRFpET19xQ19iLWEwUUNncHNqbENxdTN3MF9LYnZpUW5aSFFBWi1ZZmN5MzhLdXJmTjRzSy1ua3pWYW9hSW95b2JxdE1OalBZVDlGZ3Flbnk2dE54bFFkT0ZLaE8wUVV5WUVkMHFXSWsxN180VklYczZJNmxNekJlS2M0djRQT2xrMDBUUVpSNnc5cFJWQ09Bd1kw?oc=5",
+          "publisher": "Upstox",
+          "published": "Wed, 11 Nov 2026 08:00:00 GMT",
+          "published_date": "2026-11-11",
+          "label": "neutral",
+          "confidence": 0.85,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.15,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "How to Add Money to US Stocks on Groww with ICICI Bank: A Step-by-Step Guide - Groww",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa3gxZlBvVHc3anY5bzhKcnBPUE95dzB2Z0RSRkhtX096SnpzTUczLWFsalhQV0ZEY1R2TmdDQW5oU0ZZRFlpczF4VnRLaTFzZm9OaklsY180bnBmNVBPUXRWTTUtbDZFbzFERDYwa0RRWHl5ZkowaGd5VjJxUGFlU01B?oc=5",
+          "publisher": "Groww",
+          "published": "Thu, 29 Oct 2026 07:00:00 GMT",
+          "published_date": "2026-10-29",
+          "label": "neutral",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.1,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Subvention fraud: SC orders HDFC, ICICI Bank to sanction prosecution - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOejZkbi1jSl9FOWlVRWFvUTVrenpqQXlrbnNTbTU0TFBGZzh3N0hZY2lWcVBNeXd6ZFUycmtack9GTVNPZ0dDTGNJLTdQaS1yaUVFX0tvZXVDQVJyZy1yaW9IV0RqMGh4TzdsRmVHVEhfVWVWWG9ETnVudTY3TS1iem9adTRTRFlLU0dhQ1hlM2tVeUd2WTdBTC15UXlwTXU3YWFMWUZWaGpNN3h6dUZTeW5RclRERkppeHJEdHR3QjdpZmNiOE12QWRMUHhIQ3NnOUFRbk1fdExMMTDSAeABQVVfeXFMTlgzaVMzRFpRRnBuVHpZa2drMXdXUFdVT2dndEY5QXFCRDJON0VVeVNwbTZlemN6TTRuV09zRS1KUVNFZVZfYmVoVGcwTkNCVTh6c1Z4V3IzQm5uVEZxWWZrdFJKanRfLUxnTmdXYU5XczVieTBIUTFvVkNvUkxkZXNOVG9XVTk3aTRLMm96UXFtZVU0X2xBTV85WjY0NGUyQWE4TF9PWGcxRjAya0NsRTZuSlNIM1NzQVFOVEFFQWwyT0Mxa3pIa0ZUX2hsMWN5a2RFWU5adDhFU0xZOXAwLVc?oc=5",
+          "publisher": "Business Standard",
+          "published": "Thu, 26 Nov 2026 14:36:13 GMT",
+          "published_date": "2026-11-26",
+          "label": "negative",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.7,
+          "neutral_score": 0.0,
+          "sentiment_score": -0.7
+        },
+        {
+          "title": "Builder-bank nexus: Supreme Court directs HDFC, ICICI Bank chiefs to grant prosecution sanctions or appear before court - Bar and Bench",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQR0NmSWk5ZnlaUjllb05xYy05YnRleE5UZWNNTFpZdFllUFZHT0NkY3F6VDlCRVNEWVdzckRncm00Ul9XWXZNTHUyaFhWQkFocG9GTTltQkJzd29wb0hUUk9GbVBSTnF0RkN4cDVCbkNYekRXOEhHbTBPclFiZDAzbVFzV0ZLYkhrT2ZTUmtKVGpCaVAxc2FTbjNBN3VQamZyUXJYand1QmtINGJzczBRM2tiSEhwSFhVMEFoSjVMWmc4Wkp4bEp5TXljbkFMZTZ3VE8wbnA2Y2YyUGhyRTRQWGp6YnRTcERPOUJVWWpXSTdLbVnSAYACQVVfeXFMTmZPTTJSYmNabUdkWjAtZDNGNWhMTXBLUWd0RHBzSnhjWlp0TElmY1dacFNOcHpoT19BOWMwUkVONmQwbFFYNnpsdEloYnpBSThSNl9KUVBOcDhrUF9seVVlb2ZiUTV0M2hMUDlJYU1IckktdGVHaHRjMGFMMjZ4MG9DVVo5eHB4SUZkSHMwS0xnT2QycDFsWmtLbk45bUNKazBPTV9uMnVzYngwV0dhb3U5RU5oaG4yR1g4Nmo0QUduVDhOZUhNcEFwZ1JYaFV1SXR4QXB6OEdTR0twaWhsR0JUS0xjaHp1ZE93b3oweElQWHUtZ2kyTW9hUjI1a3JmcA?oc=5",
+          "publisher": "Bar and Bench",
+          "published": "Thu, 26 Nov 2026 08:36:32 GMT",
+          "published_date": "2026-11-26",
+          "label": "negative",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.7,
+          "neutral_score": 0.0,
+          "sentiment_score": -0.7
+        },
+        {
+          "title": "Apple Pay India Launch: Why HDFC Bank, ICICI Bank And SBI Card Are Still Holding Back - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbGRGMXQ3QkRReU1WRjhnaGt1SXZKdkF2WFpCVENUNnZFRlg0ZzFvYmNxWU44U2stZWpfd0ZCV1Q4eUVSWjJLcTNadWNuRmU1Z3BtOTU2ZGduRF9DbE5rQXY5NVJuNXdkTFpOdC1qUTFIZ0FaNE1BNGE2MjJpWXUwZTlIMzdXRXFSQUtHVA?oc=5",
+          "publisher": "Kotak Neo",
+          "published": "Thu, 01 Oct 2026 07:00:00 GMT",
+          "published_date": "2026-10-01",
+          "label": "negative",
+          "confidence": 0.85,
+          "positive_score": 0.0,
+          "negative_score": 0.5,
+          "neutral_score": 0.0,
+          "sentiment_score": -0.5
+        },
+        {
+          "title": "Health insurance premiums: What ICICI Lombard, Tata AIG, Star Health, Niva Bupa charge for ₹10 lakh cover - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNWZ4OHJ4ckVMYS1VTnBRZTVUT0QzeHJnZkJoekhWTzRXZzg3d09pckVOQTk4TkFUM3gzMW16SEhuZ0dINGVPZXZGbTJheVNNcjFyV0JUZGtlMXlWU0dPdmN2TWVVaURwdlpnT0d6VHV1Q2tJWlJ5dzV2c3p4RGdnMWNIeTFVSUNjMk5Ra1JlcTRYc2RtQ21HbHZlT3BxSU1EV2FTMzF5c1hfakc5ejBzaEJJUTFYSzFmTU9SZ01uS19xYlV6cjdzVU81Q2xtUldfdjJfNnlIRGZFczdpMXlOWThfc0JQd9IB6wFBVV95cUxNRV9FRlVQbm9CemthcjNsMDlRSGd5OFUyaGJsUE0wNGNfdU1IRnBwYnFtUTBtRWxDYXQzWEZaT1ZCTlFyQzl5b2RtZE9UcVFsaTZhbXpRYkc4Umt6V3gweTlITTI1aTdRQjM5SGdfdXd5YkdCM1lld08zaVlUdnJJcHlwQmx1dk5kOW1EZEo2Tnh0alFRd1l2ZXQtMzZ2Y0xrUHB5YWhWRHpkNzFDbm5HWkk1Q1NoNmdzSmYwMHpaTWtUQmNJdWNEdFZSWkJTeWVaVEZhb2RmUWNUMnVvdmZNZ0NlTXRER0l2T2s4?oc=5",
+          "publisher": "Livemint",
+          "published": "Sun, 29 Nov 2026 18:30:11 GMT",
+          "published_date": "2026-11-29",
+          "label": "neutral",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.1,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "SCSS vs Bank FD: Compare 8.2% returns with HDFC, ICICI and Axis Bank senior citizen FD rates for retirement income - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNc0VaSGFCWkFCVTBYN3ZsaU40aGJqSmdXRDI1Zy1fb2xLYjg2S3BnWmhHa0ljcVZERF9uV1NneHpfaHhfZmIwbmJqVkNWeHpWbjZrTWNjNUVMVVVBU2pETXJTTGhlckJOWGFtMkdwMWhEeVZVckFja3F5azVGbnRFV1Q4NzFKNW9zOVgyTkdLVWk1YVBhVS1BeG5ORWs1U1ljU2piSVRLR2pRUFZLSFZjX0pCN1NZeFhQaGhHYVJZeENPSDBLQmszUVNWT25lcG9qSV9YeHZRNS1lOGpsMV9ZWDNmS1d1QmZPem11d0FncmhrMWNNVlZRRmZ4N2tnTko0cHpGTUZ3VWdHamPSAZACQVVfeXFMTndRRm1xZjF2czdQVV9ndUxoX1ZVQ1V1RXN3LU8tbUc3b3NrdXF1RHlXUUg3N3VJYW5MUld4ak1YRl9MZEItYmhQMXpqTF9xNEF1Q0hXa3ZjUFhEVVphVU1Jam00RXIyTEdXTkxuRzYyZzkzSk5KRVhNNnI1RUdKOG9KdjAwa21qSWdFLU5lQUtjc3RSOG5SLWxYakZ6ak54bTF3c3JqODZ0amZJUXZ4dXFOaVgzeTYydHkwTGJGQ050a0FISjhNVk9GTGhqNW5XSEpNNGYzRmI1LUROMC1PNGFCU1NoNFNQYWlSUGxsdUhXdGU4VHlDTVdTVmhtZW5xM3RBQVhzaGRHN0ttTDF4S28?oc=5",
+          "publisher": "Livemint",
+          "published": "Sun, 29 Nov 2026 10:07:33 GMT",
+          "published_date": "2026-11-29",
+          "label": "neutral",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.1,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "ICICI Bank Receives ₹36.8 Crore West Bengal GST Demand Order - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQld0Qjlzbzlib1VtakNvV2Nlc0lnbDlPTDhwUDh5S3UyVHhPeUhUQnBZdlVEXzN0eDNhbUN0Y1ludlV2VFNOanJuQzltUnlkQWVyRWt4TUpBeWMxYW5idEFtY2pMclRZQW9xMGh0dWVKcHFwbkhMV0JXbVN0Y2Q4T2ctN2JLSkdVYVVtZkhvVVZFbU91LXJpdUJVVl9acFpkUVhFR0xwME5jaEdKcVI1ejVqTUtCSmNobU9uOTZqbThoeWJJLUhQeXJNVGhzVE1ZdTJaTUJiNmpiZw?oc=5",
+          "publisher": "The Globe and Mail",
+          "published": "Sat, 28 Nov 2026 21:58:04 GMT",
+          "published_date": "2026-11-28",
+          "label": "negative",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.6,
+          "neutral_score": 0.0,
+          "sentiment_score": -0.6
+        },
+        {
+          "title": "ICICI Bank receives ₹36.80 Cr GST demand from West Bengal authorities - A2Z Taxcorp LLP",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSWppQnFoeWYtUXoxOWZRd0NQSVVZZmZEMjFZYTRObmRrV3ZzV1VTRVRaWEhad08wSnFtRTB1VS1nNXRuSURPV0VRZ3JFbXI5dDZQaDlCN0ZPQlZ2MU1iRDF1N0V2T2x0MFhuZUFENDljR2M3TERoODVUcEpORVk0bFdCTGhiMW84MGdyd2lwSldNZ2x4bThIMlowUy1RVndERExj?oc=5",
+          "publisher": "A2Z Taxcorp LLP",
+          "published": "Sat, 28 Nov 2026 13:15:23 GMT",
+          "published_date": "2026-11-28",
+          "label": "negative",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.6,
+          "neutral_score": 0.0,
+          "sentiment_score": -0.6
+        },
+        {
+          "title": "India's ICICI Bank Q2 profit rises 20.1%, beats estimates - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMnZhRWR2N2tXZjhxd25pa0VOTTJqTE1VV3RZeU5yMVBIamd2VWxIUk1lcjlLU2JReVFwdzJHUHN5NE9SbjJlazY1X1dIV1ZWeUlIaFFPZlh0cVZfY0NKN3h6cC1WbDkzajd1OTY3U0RxaDh2TGJ4enM5UnRJRXF4alpPMEJfSm41ekxUUlNWb2ppbDZ0NFI5SHhaMElwU2hHQktF?oc=5",
+          "publisher": "Reuters",
+          "published": "Sat, 17 Oct 2026 07:00:00 GMT",
+          "published_date": "2026-10-17",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.6,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.6
+        },
+        {
+          "title": "ICICI alumni emerge as a talent pipeline for India's biggest private banks - bfsi.economictimes.indiatimes.com",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSGtEZERjUFZheVRMX2IwMkJoREdUQlB4ZURPYy1lUGNPSUNreHBZVTZWbnRsU1M2Ym9FdXJzZ1d0R2JSSEo0MTVHZnVLbG5XYjRNMWdNZXdWZEtIRC1velBvQnJNbV92ZmRWWXJPTUg4eld6VmtJQl95VW4tVlhrazFoblBVOGs2MWJreFVuelV6RjNscDVoYXRGSlk3Ymx5TnNhdEZEQ05ITEFEUXdUbnl6MUh6dDNneXBTb3Q3V3dWaTVic2tiSzd6Y2FfTHfSAdQBQVVfeXFMT1dxN0hiaFN1R0JzUnBLTE1NWng2eHJPMTNKejRGaFkzbGd5cUZoYkNjUWlFNU80a0t2Tlh4QjFVek9tUGEtY3V4WDFtbDludUdjVF9wLVVhaXdqeFlGY1VySmpSRDFselVlMlJLR2pkNzFsMkxhRzUyZlltbEIybHp0bzVrS0t0elNSb0JCZzEtTnA0TnpfUER2YjJoSjBGNVdEWEVyUGV3NG9jT3Y5Yllkd2hGd1RvTXB6LVFqdllmTGRGZVZ2MUZKejBPWjk4NUI0Qks?oc=5",
+          "publisher": "bfsi.economictimes.indiatimes.com",
+          "published": "Sat, 03 Oct 2026 07:00:00 GMT",
+          "published_date": "2026-10-03",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.5,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.5
+        },
+        {
+          "title": "Goldman Sachs picks two banking names as its top bets, lists key earnings drivers through FY29 - CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeEo1YWt5QUF0dXhRbGZvOG5Vb2ZkaFJPYnlNQ181MnlKYlMxT2xWYVdRcXZMZ2VjRTZiQWhuSGxpWWxDQUVsdXYtcVdFdGZoVUtSU2M5N05NU1d6X2Vsd0R0RTRGVHhkN3VPS3hmT2pSalduS1ZIcmtDSjlMaDE2cF9zSk1fYkdSY19XQVlIWi0tXzdBdHZXMC1qVlRBQVVMd2tXSnlPYnl3NzEtcWY1NEdJeXpVVTZCVUFZQjFmcE1BV2lDUFB0aG1udEcxTV9MOVV5QmVpSWxVdzlia0paUUtIUzfSAeoBQVVfeXFMUGxnOG1JekRKT2ZGQURtWW41a2FNeThDWUs4UFY2cHIza3VaN3RxRExLQzV6Y0o5RnEwZ1k3RlRiRURLenJFNk55VV80Znlvd21GZEZxZ3RPRmkwdHoxOWZWRk4xMmNSd09DUDZDd3luUV9PT2NCQS1YX1BOWTl5RmV2MlRIclBuY292c2dJYjVlaFljRklEOUlEY3dYckpHX2hiaDF0b0ZibUF0Yjg3WmwwTElkbG43cVRNbm4wT2Z4SmdzNE1jSzlhMWlwbHVFN0h5Vml1ZFV3Q0NXQWRKU3REVFR5TUJLY1p3?oc=5",
+          "publisher": "CNBC TV18",
+          "published": "Mon, 30 Nov 2026 07:03:12 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.6,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.6
+        },
+        {
+          "title": "News by CNBC TV18 on TradingView, 2026-11-30 — cnbctv:d30c25085094b:0 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82QzFNUTZtbUFESzNUTktFZ3BEazA5dWVnbDg4MFpUVF9rNFFaeXplbUxqNkdZTzhwcjJ5YUV1eV9ZeG0yNk1JTDFQWU4zeWtMenFQTWEzN2JoVW9ycmNkdUxNeElKdGc?oc=5",
+          "publisher": "TradingView",
+          "published": "Mon, 30 Nov 2026 07:03:00 GMT",
+          "published_date": "2026-11-30",
+          "label": "neutral",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.1,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "10 financial changes in December 2026: New bank charges, SEBI Rules, NPS and income tax deadlines - Upstox",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOY0xyc2lNOUVTVGVXV3M0cERBazBTOUNQR1dtSGVHNmxqWGhHUjU3ajBRTUF1TFJqZ19LM1BKM1RsOXlXZmNtOWV6U2w4b1pHbHBWSWJseENRajhYZERXbmcxa0FENzZ2Z1FZTVpZY2tWMXJ3djVFLTJOU29IeWRLZkJ6VTc5bzY5d3dYUUVDeFVaSU1ESENwMDBwdG0wclZjZkxkbEF3Z2lsTTBjblI2UnlzTi04U25OSWtBb0ttU2stdV9HYm9qVXpWZ01qeU1qOHplSEFSRjYwWmoxQjdUMUtQdHNqMFhZZzk2YWg1V2s4cWdoRExHVXZB?oc=5",
+          "publisher": "Upstox",
+          "published": "Mon, 30 Nov 2026 06:16:38 GMT",
+          "published_date": "2026-11-30",
+          "label": "neutral",
+          "confidence": 0.85,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.15,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Gold, ICICI Bank, India exposure: Chris Wood's market playbook - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTkNuemVGU195bmtLLWR4Y25HSG4zbjdnMUdnVFp3UjR2d0RzWG9TTlRmRjN4NFNqenRLMmtUMTdtRGRwWUxMQ21aQUluelFYcHB6SjlYcHFPaldqSVppS1RyYzdNQm5KdXpzMHpLRjNIMXI5bWtCRXRPRERPM1BJYVJLZVBvYnl1UEVzamluNVhOZXZCcFJ1MzR5NFExNGdlMlNwNE1WeXJPd2EwdmhxZ0p2VjlfZHh3S29iMF9MWnBVYlNX0gHKAUFVX3lxTE9jVDRzMXNNOF96SkdjSWk2WEVmWUNkZE41bnUxSzQ4ZldDREVGbnRYMWJINHlQWjFUOFUtdFl5NXpZaVBNakJhZFFGbVNsdlFXZm8zMjhXeWlhTE9mV09jVThTdlY5cmQ4cEtBR1h6aVo4TEZpbmd3bmt0X0lLUHQwR1JjZHF3aEx6NklpV1hPV2dkWlU1WGhOMG1NLWpsNzZwZWMyc2JadEdJbzA4LVlJQ1lzMHBDNG5DejcwRy0zaVBpb1RZS2xTLUE?oc=5",
+          "publisher": "Business Standard",
+          "published": "Mon, 30 Nov 2026 06:14:55 GMT",
+          "published_date": "2026-11-30",
+          "label": "neutral",
+          "confidence": 0.8,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.2,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Bank holidays in December: SBI, HDFC, ICICI branches to be closed on 17 days this month; Check full RBI calendar here - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUGFZQVNkeEhyRFEyU2ZDLUVGakZlbWFMVFZYdHhhTjdoQ3BWMUNsUUVCNl8ycV9NSy1NOFp1YUVVQzYwNWg4UF9JZTU1UW1RNkdrY0hQb1dkUzVSUHBSNVZWa1Z1TkF4V2xJdF9FdjFSUDBZejQ2QkMxNWZRWGEtZVcxaUtGbjdERWxlQTllU0Z5TnNoY0hyTHhuQTdNZzRqT2M4UnBMRVhVNGtRaUhNTFB1blpoQVpiT2tac2pDMEw3QzBleGdiZE9TR1pTcmVCT3h6TUg1cmMxTUptTGt1SjI3NzhCUnFWNGZRdWlWOU1EeDFoekhiaDY2aHdpeVVD0gGGAkFVX3lxTE9fY0tRcnk1WF9GOW5Qa2VVYjlxb2lNM3FqSGd6Um5vUm5WX1k4eTZtV2ZUZ2JUWS02Ny1SR0RkanhSQUd1V0JYR0Fja2JaaXk0N2FhbXZ6WURtTFpBZ2RLbTRqOS1FQ1hnQWFoMWVWUE43YzZLdXoxemxORktXYTF6Tk9BakE5UmZDdFd6U1ZGSFdUX3hnOE15Z0trN0JIbFl2ZDhYZUc5a05QSTdteDVTYTF3a2xvUFVvZVFPdE9DeGM0US15ZEZsUTlpRENVUEhsWERPeGFkVk01TEkzeXphZlJ5MW1ZOWpaWmpHcVhsVThkbHdSdDF5OFNDUzAyYVJOT2w3alE?oc=5",
+          "publisher": "Livemint",
+          "published": "Mon, 30 Nov 2026 05:21:48 GMT",
+          "published_date": "2026-11-30",
+          "label": "neutral",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.1,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "ICICI Bank, Axis Bank lead Bank Nifty higher ahead of RBI, Fed Policy meetings - BusinessLine",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ0ZxTUhWVXVWN3A1c0JjY2tMaWY1R1Zxc0RvSkFJU2Vya09rY29RS216T00zYmNYNjdwWjRMYkg0ZXEyeXRYRDhickZKZWZwX2hqbGxwdy1PQTJWQnQ2UnN3M19tb0lLOGQ3TkRRZUdLSjM1OE0xTDdPMnRKeGE1cFlIY3RlbTk3NEtKMXVNNUs3RDg1Y0NkN1V6a1E5UUtrdGU1clVfTnJRYk00alRSQWNxWGFjYU5BOUpCekVpcmlYWmp5UFVsNHBRaFJZdHkzcFdTTm0yTVFldXJkRGNQT1o0Vm5VdVpOX3l30gHyAUFVX3lxTE9QMERkeGNHVzc1OXdhZXhXbjhBRTVQSmk0ZlhPQzJpZVhSUkl6RFItMkpyUzBzaUM3TzM2QmZGT1hpRzFubndIWC1McEllWVluOThqdW92WjA0ckk0QnQ4QmVkUEdvdE5TM0hvU1dRdVNkZi1UaV8zY1JtcEE0UW5XcmVJdFhHZHpYbXVlRjltSGhJRU5KSVVOZEN0emlKV3dOUTFSOVlwZkhyY09fQzBDb0VWNHQ5dnEtTW1TeUZLbFNEWEhaaENVc2tOTUZLUzVINWdzUDFiZDVjMS1NVmtkREVNMGJhSHhoa3FXQXpUYUpn?oc=5",
+          "publisher": "BusinessLine",
+          "published": "Mon, 30 Nov 2026 04:53:05 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.7,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.7
+        },
+        {
+          "title": "Weekly Recap: 0.20% D-SIB buffer and tax demand of 368 million rupees - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVkdIWW5RV1dGd0lDZXdlRXJBYzJwbW9COGgyYUVUTDFLYUtDMjVDUnkxSmw1d3NRTEVQaEdaeW1uazlVSHV2eEpqUHlHODBINEpKUmFLbDlUTHhpNURBLTdmR0RyUnhsOVA3TE1ld0d5Q3RqS3J6WC10TlFDTFo0SlIzUDAwXzBwd1ZCRHhRYmI4dk40UWU1SXN5ZnF5WGotSjl0VGVrWlJxZkcxbXJzdnhSYzl6VWtiV1pySllaWi1iSlZpM1dIQQ?oc=5",
+          "publisher": "TradingView",
+          "published": "Mon, 30 Nov 2026 01:00:00 GMT",
+          "published_date": "2026-11-30",
+          "label": "negative",
+          "confidence": 0.8,
+          "positive_score": 0.0,
+          "negative_score": 0.5,
+          "neutral_score": 0.0,
+          "sentiment_score": -0.5
+        },
+        {
+          "title": "CEC Kargil Meets ICICI Bank Delegation to Strengthen Banking Services and Youth Engagement. - Administration of Union Territory of Ladakh",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTUl6WVoxZ2FWRWVzNElOTnN0TUJLYWRsYVJLUTEzQkdNMDZlOUVRSHU5RVpmaW9uZE14WkFxWUdobE1IN19yNUVkMjBwMGVDdDNIWjlaUDYtUHJFdGlZRjhEOWd4dDRZSXZnZUlYT18wcUtCbkl0TUFQUzFBeFZ1Mm1Bamg1QXl5WFo5TlRYMU1TMDRydUkzY1U5cHFtMGZIcXFXUk45bS03dHZiRldRSkE0MA?oc=5",
+          "publisher": "Administration of Union Territory of Ladakh",
+          "published": "Mon, 18 May 2026 07:00:00 GMT",
+          "published_date": "2026-05-18",
+          "label": "positive",
+          "confidence": 0.85,
+          "positive_score": 0.4,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.4
+        },
+        {
+          "title": "ICICI Bank extends rally, soars 10% in 4 days; market cap nears ₹11 trn - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSmlYWHhPZXVzNy1JcHhOY3VMcm5TWUMwSktab2FZbjM1UDAtQVRKNTRVQ3RDblliSU82bnJvSUQ1Y0ViWWxXLTktSXBjaGZ6VW1wekRfV2FqTHhEdVRnTHYxWm4tM3VFb09jamprOUw4bG85WDVXUGhxOExham5qM0VVdUFPSEVkV1h6emFHaTNOMl8wemh1bFhoWTdzd0pIdXpwYW5SRnVDYVVVbTIxUEdIVDFWelZyNFJTRTJMcWdSN0NVLWQ0WElUbXJRdGvSAdQBQVVfeXFMTTV5QTByQ0tGQWdndkNubTdTQ3h4RS0xbzRfZTA1a2JlOFVJZTVNOXNVQzcwamk5RVlvUFNMLVlzdUdRMDBXUUF3d1RTYTNMWE13cHNibWx1VHVyMHJiZmNvZ29XRGVycWdRX3RTdTlTRXpLd1U5ZXpWX1dvZDZmdEQ4cWdqbnBGVTZuVzZEWERVeEtjdWEtWFR6a1V6ZkRxNy0wbWl0Tkh1QXZHdUhJbTl6VnU1RGhXZGJoRlExOXVzVi1vUmVvdjM2aEFZRmRqa2ljaUI?oc=5",
+          "publisher": "Business Standard",
+          "published": "Fri, 06 Nov 2026 08:00:00 GMT",
+          "published_date": "2026-11-06",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.7,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.7
+        }
+      ],
+      "methodology_note": "Groq openai/gpt-oss-20b classifies the tone of public news headlines and summaries. Scores are model-generated text assessments, not calibrated probabilities, stock-return forecasts, recommendations, or investment advice."
+    },
+    "nifty50": {
+      "slug": "nifty50",
+      "company": "NIFTY 50",
+      "query": "NIFTY 50 Indian stock market",
+      "model": "openai/gpt-oss-20b",
+      "source": "Google News RSS",
+      "article_count": 20,
+      "failed_article_count": 0,
+      "sentiment_score": 0.4,
+      "sentiment_label": "positive",
+      "counts": {
+        "positive": 14,
+        "negative": 3,
+        "neutral": 3
+      },
+      "trend": [
+        {
+          "date": "2026-11-26",
+          "sentiment_score": -0.5,
+          "article_count": 1
+        },
+        {
+          "date": "2026-11-27",
+          "sentiment_score": -0.4333,
+          "article_count": 3
+        },
+        {
+          "date": "2026-11-30",
+          "sentiment_score": 0.6125,
+          "article_count": 16
+        }
+      ],
+      "articles": [
+        {
+          "title": "Stock Market Update 26 November 2026: Sensex, Nifty 50 Trade Lower After Opening Higher - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQazZmZzFJeFNOOWhnM2pZUjlZM096TENxc05IbkVZdC1HNmJ5MUpnVHdjQUMwMlFiWkhiclVLaHJVTVRoTkFSUUFsM1o0NlFNNm81VHY5Yl9QVE1jQ2NHdVZMd3B1MUtqV2EyNFpSVXA4czh5b0RUTllseEZGS2FNbTcxZjBiaWJHckVxNF8tbmktOUNhb3RZ?oc=5",
+          "publisher": "Kotak Neo",
+          "published": "Thu, 26 Nov 2026 04:13:52 GMT",
+          "published_date": "2026-11-26",
+          "label": "negative",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.5,
+          "neutral_score": 0.0,
+          "sentiment_score": -0.5
+        },
+        {
+          "title": "Nifty Bulls Hedge Bets as India Rate Hike, AI Trade Revival Risks Loom - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTllEODh1cklEQ3BSeFdvdi1GQVJFcWJ5bFgzVHZhajFZSy1zQjJweHk2TnVqa0hMNDJpWVdPcmxyaG9OMTNGejJFbWxwODA1LU1KaGQyb1MxYllYSHhNWkdrYjJUenE2dVFSaWVFeGtkY1E0MWRZODhvOGcwMWwxMXlNbExDd3QwV1FyYkhuWExISnQzZW96N1J4WlgtcmVKQTRuZ0JzT0xrZURibldkY2Y1azlfM0x2eTlEMjRDWU8?oc=5",
+          "publisher": "Bloomberg.com",
+          "published": "Mon, 30 Nov 2026 08:37:51 GMT",
+          "published_date": "2026-11-30",
+          "label": "neutral",
+          "confidence": 0.8,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.2,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Stock market today: BSE Sensex jumps over 1,300 points, Nifty50 tops 25,950; key reasons behind rally - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQS1lcHd2cTdTb2JMbzQ4ajVqVGJTMmFUU19pczNEcUs3TmxXOF8tOTBscE81X1M5dDJYbHpJbmVGRXlkY2IwRW5SZ1hDVkdCbG5mcnl4N0tSMnpNckdqaHFpTzM1eFBzNXVsdUFQOTlpU041NUpBMG02WTcyVGk3OFdFZlZGM002c1Q2TDEySXBlTS1xYlB0ZDFURlh6NTREWFJFa0J6ZVFXcmNIU1F1bEZSZTdmWFZrMUphVTg1MkRPQlZ6MER3T21zc2pqWXREcEVVMDdnem12WG5vMTQyMDk2NEtFem5Zc0JuZHB4MEZVWlBUTzNVRjJ0OGtad3pveEpIbWpyWEVtRy1mUllB0gGUAkFVX3lxTE10TEkwRUdLcXZaRmVIMjNBWmJvMk5XM0o1UHYzeXBXV0xaV3lvT1lDVFBpd3NmYmQ0Z1E3Z3pvVDNENTRFT0t3d21yYXhmdVUzMjVkWERqODZPekNaME82Zl9mN3lKcmNSQVEtdGY4aTZIWU82UmUzTU5wbGdTT1gxVWZUMEtRUVRSUi15QkMyWG1SVks4Qy1XMzc0SDBmM0djQ1FTZmFKNC11TEdhWURqTVJfSy16a2Q1N2gzT0tVdmo2MUJPRVp5U0pGN1ZSeTFKdV9jSEdqeWZsNWF0aGZhY29Kamo2LXJ0QUNPNWdtUWQtVUdrejF5SkY1N0JtclU1Uk9oMDk2ZV9saklUZXA5ZjhSag?oc=5",
+          "publisher": "The Times of India",
+          "published": "Mon, 30 Nov 2026 08:26:00 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "NIFTY50 trades above above 25,900, SENSEX gains 1.5% in noon deals; BEML, Raymond, Lupin among buzzing stocks - Upstox",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPU004ZW91eXRjanZ5bmVXNEEwcnVaVlBTb2g5NEM3MDNESG44TEtSaFJuRWFvNmtTYUM2OGthbm5GUXJYMUt6bnVaY3ZtTXZMZ21sbFd3cXI0a0V3Q2JyY19Ucnd4X2Z2dXUxYkFwM0tCVElEejROcXVreElLTzNCYVdnRW14dS1wOHIwQVA2OWx3aFdTbE1BSVFtcWZmanY5LWlQSy14OEFMdnNMOUY5a2k2a21NYjBHbmUzMGI2Q0lSaEtfc2o4RWN5WDJPeTdnM0VQZGRUMjl6RmI3TWFEX1o0VnpZQQ?oc=5",
+          "publisher": "Upstox",
+          "published": "Mon, 30 Nov 2026 08:14:03 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.6,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.6
+        },
+        {
+          "title": "NIFTY50 jumps 12% in November, best monthly gain in six years; what makes this rally special? - Upstox",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeWwxQXgxb0FxVjlsaEg2cDhocGJqR19sZjBTMGdtanZUU2ZoOEZCYl9SOHltTWFUU2NhenJ5c2t6a1labEp0UUkyLVZrQk4td0RabUFEUF94c0VEaUpXVm5TWVhhMnIwNXdILXE2NXB0M0tLb0ZIMEdRdFRrQUt4NDhLRnVERnpUYUJSSGVpVVBFMWJ2U3RDSFBta0d4UXNpX0MzNFQxMkwtbFZKeGdsaURCUmdyVVlRS3VxbVM2cUZVLVRIdTAxQmhtY0JHbGtUR0F5Y2hmOGFwb2EwejNKU1RlOA?oc=5",
+          "publisher": "Upstox",
+          "published": "Mon, 30 Nov 2026 07:36:50 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.95,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "Godfrey Phillips India shares jump 9%; here is why the stock is buzzing on Monday - Upstox",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdWNYMjM4MVJ2UUNoZWUzTTlpU0JPWHlaV1ZfakstS002MG8tOXp2Nm1RQXFqZllHRmY0LW9FR3ZTMWU5SnZ6OVdEZ09pNk5SMFkydl9IdUJlbVpzQTF3M0I4RzBiTHdWTGN3ZXRyLWdWVjhqTVZZMl9QYWZ3TXJfdXpLd3hEVlJXVHdTTWNsTTJNSXJQNVdLNEhiSlp4VVFFNnB1d3A0X2tob3A5UkpvaGxabDRRMkNmcEJFck1IRHJzR3hIMzVnOWpucGJCVjJPemlJMFF1YnhvUUVGMEE?oc=5",
+          "publisher": "Upstox",
+          "published": "Mon, 30 Nov 2026 07:13:34 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.7,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.7
+        },
+        {
+          "title": "Sensex Gains 801 Points, Nifty 50 Rises 227 Points; Adani Enterprises, BPCL in Focus - Dalal Street Investment Journal",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSWp6anAyTDdlOGpxbVoyb0p2eVFueHRYNUtjU3pRZWNudk03aTFHLVU0cUo0dXB5UFVmOEpLLWJOSkl6dDU4U010S0F2SnhlVEIydlpaanlKQk44ZlhTZDNrTEpacWRhQ3c2RzJPb2ZudElHc3U5THhiWmVUWkJwa3J2b3BQSkJtc1pYNU5JeFYySzB4bVNHZnFxN01vWm1jbUd5a1ZSR25aMVo4RTJEOFJlbXM1a3VJaWlNLVdKNFNzejZ1N2V6LV9n?oc=5",
+          "publisher": "Dalal Street Investment Journal",
+          "published": "Mon, 30 Nov 2026 06:41:18 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.7,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.7
+        },
+        {
+          "title": "Why is the Stock Market Up Today? BSE Sensex Soars Over 750 Points; Nifty 50 Above 25,800 - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
+          "publisher": "Kotak Neo",
+          "published": "Mon, 30 Nov 2026 06:32:26 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.95,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "US Stock Market to Move Towards 23-Hour Trading From December 6; Check Nasdaq's Revised Timings in IST - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeE5PRVlRWnJpbERCb0txWDBNel9IbW5iTkxuNUFEODB6enJ5ZG4xMW9kdE5tWWtGc3FKWXliSWsyRHpTSUEzbEZtdWN3MWpmc1A2NS11WFBlelBqaG8yQUFIZ1lVOWJLX1ZkUW00MHpoMERYSWVYZWdJMFA2UGdPdE1wWXJ6U3luaEVRbU5aZHBxRmx2aHYzdG00bWF4bS1kTHcxX1RJNmJHSXFTakFXUjkyWk91X3hoVDlJ?oc=5",
+          "publisher": "Kotak Neo",
+          "published": "Mon, 30 Nov 2026 06:27:27 GMT",
+          "published_date": "2026-11-30",
+          "label": "neutral",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.1,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "MSCI Rebalancing: Meesho, Coforge, LIC and Adani Green Set to Attract Up to $2 Billion Inflows - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTi10cjdMLThJckdiOENWTV9lUVhodEpVUnRKbHlyTjhySXJENmV5SFZaUm0yVERCLURIc2NRcmpRdkxIUXNlRGxnRXlvUVYtUElqWXNXVFpyOExNbkZDNmh4OU5FLV94YnFOZWNnQklhaDBVZkNFQnZ5V3FwUklSTzA4RXlVdWYyLVR3WEU3V0NDSGo1?oc=5",
+          "publisher": "Kotak Neo",
+          "published": "Mon, 30 Nov 2026 06:06:34 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.6,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.6
+        },
+        {
+          "title": "Key Factors Behind Today’s Market Rally - Equitypandit",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YeWhZbDlPNUhDWTdyTnEzMlpwem50bnh1N0o1aGh3OWdnejBQbDlGZlN1eWRIeVVfVE5KcnZ5d2JuZVpqa0JqR0g3RjVPWnJFMFhXOFhLUnZma0RZQjQwT3AzTkhncjQxX19DQ2lHejR6QUZaRnlTRGdnaw?oc=5",
+          "publisher": "Equitypandit",
+          "published": "Mon, 30 Nov 2026 05:53:31 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.6,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.6
+        },
+        {
+          "title": "Sensex jumps 885 points, Nifty crosses 25,800 as foreign inflows, banking stocks drive rally - Fortune India",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNFVMOHlmV3MzMkpWWERVVFJ6Sy1HWGt1SHdIZk9Bd05iWW9BWGxmMVRFNVlDYWJOLU5QM0xBSnBxTndJMGNjVVNqZzNXcnNmdUZrUmVYR2Z6bzF0aHNNdlEyZldrM0UxMDZPZmZ2WWg0M1NaZXBfaWpJbkZDSEwyNkg4UFhhMmM4SmxlczdVb000VHEzX0pfWk93YmdvRXdHcmx4d19JTGNHY09lc0FaQ3VuTUJaakFkbkI1Ql9rbjlBVWlxUXFCUTNzQTA2d3dhT2R6dDFR0gHjAUFVX3lxTE5DcmVNNjk4dWw5U1BtZ0lMeEZuNkRmUEVUd3RfU2tiWUNuOFVxcU9HQ0R5bzc0RS13Q04xdVJ2eTlTV01WeXlIb3FnMW8xMkFTd25CWHVONlZwdlZzb2ZuUHB0bS1LRXNEdmFmLWdzQVZMMVAybDhTSzhCWVhaTUY4cFZ5ZnhTaGtzQ0ZSc25lUmh2d29FamhRdVFlYmhfS1J0dzVIM0VOTHNjYi1ETno5QndxY3lBMlR4czM2QnltcnlFNnltc2lhSWJMdE9tM0RTdjhwTDVLUGU3a0NOWG5Id1VZ?oc=5",
+          "publisher": "Fortune India",
+          "published": "Mon, 30 Nov 2026 05:43:01 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "Opening Bell: Sensex Rises 760 Points, Nifty 50 Gains 201 Points; BSE, Adani Ports Lead Gainers - Dalal Street Investment Journal",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTk5EdmlRWUZXMUhBeks0b0FyVkpodUFRMHRsb1FwWl9fTEJLRkxlRHp4M2Z0OF9EcVB0R0VoM0ExYXFLRWo4M1JpYjNfUmdZY3NGaFZNR3NuUklLZFZFeFNQaTY1N05ab2I2SE01ZVJya3JEU3E0bTl2dFA2V2hsOE04NUZhTTRWLTlDUW9aeTVXaHJ3b3JGQlo0al8zeTlxZUxqLVlKeGZHa2pucU8tVlQ0RzdrTGZRSnBwZVVOZ3IwdTA4NzNDOGdPY0lQTzRJXzBCZzRXdw?oc=5",
+          "publisher": "Dalal Street Investment Journal",
+          "published": "Mon, 30 Nov 2026 04:34:03 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.7,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.7
+        },
+        {
+          "title": "NIFTY50 surges 200 pts, tops 25,800, SENSEX up 700 pts; banks, Infosys top gainers, IndiGo slips over 2% - Upstox",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOd1B3S0hrQ0YxYW04bTdhakNPbGNOcXhFcE5pM0E5dXpDZzdwUVR5QUJtcl9DYWFfM1JvV1RSNXVyN041c0t3clFpNlVTTnZ4N05VY1VXV3B4RGExZnplc1Z4aWR1U3ZHS0pudmJhb2hMNkRHR0hrOVRRTnBVQllyWlVlSE5aZG1ZS0NxYnNVdGFBWEVpbndSZUNfN2RJRmNpRm0zWWp4aEF0RGVmaUszTkFmOFdtY3Axc3kybWgzWVo4MFNIUDNvcnA3Mk9yN3E2dUppMEpfMnFtYW9aRWpoZ2pIUGpPSDVJZy0wNUR0aHQ0QQ?oc=5",
+          "publisher": "Upstox",
+          "published": "Mon, 30 Nov 2026 04:05:39 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.7,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.7
+        },
+        {
+          "title": "Stock Market Update 30 November 2026: Sensex Gains Over 650 Pts, Nifty 50 Above 25,800 in Early Trading - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOajJFdGhSYTBlNnRsVTN4eFVoLWdzQjMwaVBLUUpiWm0tNHVLbFpfTTViaWVxNUJHZUk1RjJPcEtqYk1Ub2psX0c2WF9rMmo3SHByVTZzWW1ZWnRDcGxPeDhaRjhRN091dk1PV20tSUJZRGpZYml2WVNvU1Eydlp3YVdjWTdYTmlVajBlUWtIMTdxcDNzeGxv?oc=5",
+          "publisher": "Kotak Neo",
+          "published": "Mon, 30 Nov 2026 04:03:07 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.7,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.7
+        },
+        {
+          "title": "Nifty outpaces Wall Street in Nov; experts see India outperforming in 2027 - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcjJ6NkVrYVVtbXZhbm1HX2Mxc21ZUVFEZkdRR0NYQmpOZl9XWlpxaDBtdFgtNlVXODYxQnVGQTRVTVNkNWtlZ25vWjRkOE1XREJjRDFEcUdLR0IyTXdhcnV1T0xQM2w4VE96M3JlU05Hd3BqN2J2NHMtckpqSmRTdFczUEc0ekVVRlBCOWhWdkVJV0tJQVZ4cG9NdVNRTXo3NjhmLWdMekM1NHZkRkVEanM4blQzeUdkT2FiaHVSU3VRLVctWnRoSTJEcGZOLUs3cUpFd1FSb9IB3AFBVV95cUxNV2NKN3J1SFdfNDRWTm5mc3R1Mm5HTVhadmdzZzVuTlgzQnJLRW1jUkpHSGpBOG1ZUHliSDB6ZVNwWnkxZmtHazlVWVNzLTNwRU5WVGQ0cWFxZXRPSkY1aWhUS2VRblZlVzhYMGlFMTJ3bTJFemZheG9jaDJwM0RHWDdFSFZ2Y2gzMVI3VHFEUktTUlZXX2JMX20wOWN6Nl82bGNpTFdoR0JRaHEybGRwQXVtcnRxMG9aUGd2b2pVSkQ3MEVXNGU4UXRHVWw5Zld6OTNsMm5pYlV0REE4?oc=5",
+          "publisher": "Business Standard",
+          "published": "Mon, 30 Nov 2026 03:37:34 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.7,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.7
+        },
+        {
+          "title": "Pre-Market 30 November 2026: GIFT Nifty Points To Positive Start For Indian Markets On Monday - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR3hhRWV4T3lpZmVCMnJWYUZXOHlZZDF5UU1Mc2xXREpMb1BJMzQyX3FjMV9QZG54VVdGX2YwS19PNFVPVVh4TEJ6WXVhX1FNN0xnWC04Rl9ZWGxKTXhPa0VvZ2JOVVFxU0Y5Uk5fUE9iWkZCZEhZLUVGbHRfa3cyWXBNZlNKZlR3ZDhhZmhTbUl6bjdOTUthazNZRkJfTXZWbF9Cb1VLblh2RHE0UllBRFItYjNPTVNKVF9OQUFXT3ZQWUU?oc=5",
+          "publisher": "Kotak Neo",
+          "published": "Mon, 30 Nov 2026 03:01:51 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.6,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.6
+        },
+        {
+          "title": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com - NSE",
+          "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE15aFBDQy1lOHpHNnVLU3dRM1lsWmNDMVRQNWJPcXBDSklxT1VIUnVxVDMwRHJsRTJtdmNLcEd3?oc=5",
+          "publisher": "NSE",
+          "published": "Fri, 27 Nov 2026 08:00:00 GMT",
+          "published_date": "2026-11-27",
+          "label": "neutral",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.1,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today’s Trade - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
+          "publisher": "Kotak Neo",
+          "published": "Fri, 27 Nov 2026 08:00:00 GMT",
+          "published_date": "2026-11-27",
+          "label": "negative",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.7,
+          "neutral_score": 0.0,
+          "sentiment_score": -0.7
+        },
+        {
+          "title": "Stock Market Update 27 November 2026: Sensex Down by Over 150 Points; Nifty 50 Below 25,900 in Early Trading - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcjIwZ0pNcTkyb0RpSlpuSmNjamg0a19LU0tOV2F1eGdqd1hxWjRrYkM2Z2JXLWtLU21fSGxYQXdxRURpYXI3SzUyNExickxaLTFTbkhfamREME9jSFpvMVhtLVRtcmExbjJ1QVRiSUpXR2htU0NUUmx6MmRfc2hxVld4UHhJX1lxRXNuMVBaMnlIQ0pTSXJj?oc=5",
+          "publisher": "Kotak Neo",
+          "published": "Fri, 27 Nov 2026 04:23:39 GMT",
+          "published_date": "2026-11-27",
+          "label": "negative",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.6,
+          "neutral_score": 0.0,
+          "sentiment_score": -0.6
+        }
+      ],
+      "methodology_note": "Groq openai/gpt-oss-20b classifies the tone of public news headlines and summaries. Scores are model-generated text assessments, not calibrated probabilities, stock-return forecasts, recommendations, or investment advice."
+    },
+    "sensex": {
+      "slug": "sensex",
+      "company": "SENSEX",
+      "query": "BSE Sensex Indian stock market",
+      "model": "openai/gpt-oss-20b",
+      "source": "Google News RSS",
+      "article_count": 20,
+      "failed_article_count": 0,
+      "sentiment_score": 0.24,
+      "sentiment_label": "positive",
+      "counts": {
+        "positive": 9,
+        "negative": 3,
+        "neutral": 8
+      },
+      "trend": [
+        {
+          "date": "2009-12-07",
+          "sentiment_score": 0.0,
+          "article_count": 1
+        },
+        {
+          "date": "2011-01-09",
+          "sentiment_score": 0.0,
+          "article_count": 1
+        },
+        {
+          "date": "2017-03-25",
+          "sentiment_score": 0.0,
+          "article_count": 1
+        },
+        {
+          "date": "2017-05-09",
+          "sentiment_score": 0.0,
+          "article_count": 1
+        },
+        {
+          "date": "2017-05-19",
+          "sentiment_score": 0.0,
+          "article_count": 1
+        },
+        {
+          "date": "2017-07-19",
+          "sentiment_score": 0.0,
+          "article_count": 1
+        },
+        {
+          "date": "2022-09-23",
+          "sentiment_score": 0.0,
+          "article_count": 1
+        },
+        {
+          "date": "2025-03-03",
+          "sentiment_score": 0.0,
+          "article_count": 1
+        },
+        {
+          "date": "2026-06-12",
+          "sentiment_score": 0.8,
+          "article_count": 1
+        },
+        {
+          "date": "2026-10-01",
+          "sentiment_score": -0.8,
+          "article_count": 1
+        },
+        {
+          "date": "2026-10-05",
+          "sentiment_score": -0.7,
+          "article_count": 1
+        },
+        {
+          "date": "2026-10-08",
+          "sentiment_score": -0.8,
+          "article_count": 1
+        },
+        {
+          "date": "2026-10-09",
+          "sentiment_score": 0.8,
+          "article_count": 1
+        },
+        {
+          "date": "2026-11-30",
+          "sentiment_score": 0.7857,
+          "article_count": 7
+        }
+      ],
+      "articles": [
+        {
+          "title": "SENSEX Chart — BSE SENSEX Index - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ScU50UlFaMHVHcHBwMTRXeEg1TUVkSzhCTzhwNURKbG41eFFKYnJ6VUJpVVdDUGJ1eHYteGJKb1YyRzFZbXM0dEt3WFhuNkVMTDllYnBhd2lnZVE?oc=5",
+          "publisher": "TradingView",
+          "published": "Wed, 19 Jul 2017 10:50:45 GMT",
+          "published_date": "2017-07-19",
+          "label": "neutral",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.1,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "S&P BSE SENSEX (^BSESN) Charts, Data & News - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vZklsMGVMTXYxN0pQOVJGaE1ScFplNXRNTFM0Q041Y0xoWUVlNFZyaWlPSGFDZVEtUG8xbnhiUFJzRkxVT1FfY3hzX2xPNVlGMTc2bl84aw?oc=5",
+          "publisher": "Yahoo! Finance Canada",
+          "published": "Tue, 09 May 2017 04:51:32 GMT",
+          "published_date": "2017-05-09",
+          "label": "neutral",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.1,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Stock market crash today: BSE Sensex tanks over 1,000 points; Nifty50 at 22,231 - top reasons for fall - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOOEVDMlh3ZDZtWFpiU2VmakpnY29hTEl4QnJibTk5LVhtWlB1ZFNXaDZDLTJtRDU3Q3BkVE5ieXlCY2lHLVVvV1Bub0FaYTA2M01iZEpPdnhqS0lVZDVESDRfVUltclBlUGZuQlRSclppTzdsaFFkSXFKcEIySDRhd3k5UzNiMkE3R01uLXN5VzFPaVNRVWtiTzF4cU1CdzdoRHlJaTJndzZzMFNtaDNOa3hHZWdYeHdHNktFRjZRcy05MXJtZmtlMHhKWEg3eUF2ZEVYeENlWnJhOEg2TE53RUJJeXZIdG9xSE5wMG5nWGhjbUdRTDMxcGt3Y2hyUkFoZ1ZiSlowWWFqcm1ueVlRc2FSSGJhV1ZmVUhHQU43VGJkM2l4TWlnb2lxZFBSa0JVamVEa3FxVXYtZ9IBvwJBVV95cUxQNHczMnIwSFY2WVlXdldDNGlMNTVvdFRsNzRGLXE2X0NpbldxMWN6OTR6dnRudmhGdkZ0bWVmVTh2d3BVY3R3azNaMlRUcVZ2T1hKd2lzR3JEcTVjUy1xUHE5WFVmeW04OHRJTXpNalExUkhEUm90am5mY1VtSnpRWGVsM2dTMVo3RmlKRnhQNVFwT0Q2Q1B6cE5SSVB6eUJRaFNOSDlIOWZXQ0wyaFdXNWphdkJ4TldkSVk1MXhhUXVncVRQSGtmeW9zMWFQeXgweGdOcTA4RW5pYnFvZUJXa09NbS1uQk1pRTRaMVhVN0lqSnlIbzVnN3djRjZYdVdkNTFYY0NZQmVxS0c4NmpOc1BtV3dFd0JxWmpsSTluNEtwN1BLS1lzQldwNjNUVDlzLUYzVU1fM1RVeDhUNGQw?oc=5",
+          "publisher": "The Times of India",
+          "published": "Thu, 08 Oct 2026 07:00:00 GMT",
+          "published_date": "2026-10-08",
+          "label": "negative",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.8,
+          "neutral_score": 0.0,
+          "sentiment_score": -0.8
+        },
+        {
+          "title": "Indian benchmark shares post longest weekly losing run in 25 years - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa2lpSGdlN0dhOTM3eUw3MlQtN183dHZydW95WXVWM2MyTEFaeTlvRUllR29aLWJxT3dvdVNmNlpzTGVldkpIMFNScVVhVEJ5TTU5TDhoVTZZWlpXbENCUHlKMWx3MmJ4bWkyU1E1OGF6Sk9YakxYcHRyM0tWdnlrX0NpQktmLU90VkRRVG5FQXdPZ3c3dFV0N0xndUdrTl9lY0xKZUJsNmY4LS1BYndDNENRZC0?oc=5",
+          "publisher": "Reuters",
+          "published": "Thu, 01 Oct 2026 07:00:00 GMT",
+          "published_date": "2026-10-01",
+          "label": "negative",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.8,
+          "neutral_score": 0.0,
+          "sentiment_score": -0.8
+        },
+        {
+          "title": "Stock Market: Stock Market Today | Stock Market Live News Update - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rN1l6YVVCd3lGQ3B3azRWVUY0NmJpdFJDaTZUc2RGcXlmbklqQ2FSdlpKNWtPb1hFaEdQSzJ3YXhWeGUzU21iRk1hRDRNMjFROVdFRjRyRFZUYnFS?oc=5",
+          "publisher": "Moneycontrol.com",
+          "published": "Sun, 09 Jan 2011 21:42:24 GMT",
+          "published_date": "2011-01-09",
+          "label": "neutral",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.1,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Sensex Explained: India's Prime Stock Market Indicator - Investopedia",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCSFhaamFkSHp5QndhdDJTZklCdlhTUFJrQXpid3cxTjRDQ2dNT0xZcDVQSjdIRVhVUlFqN1BleWdvMDJndVZWWjQ4TnVVdGRwSTI3MjhSWGxxSWc?oc=5",
+          "publisher": "Investopedia",
+          "published": "Sat, 25 Mar 2017 23:43:31 GMT",
+          "published_date": "2017-03-25",
+          "label": "neutral",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.1,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Stock market today: BSE Sensex jumps over 1,300 points, Nifty50 tops 25,950; key reasons behind rally - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQS1lcHd2cTdTb2JMbzQ4ajVqVGJTMmFUU19pczNEcUs3TmxXOF8tOTBscE81X1M5dDJYbHpJbmVGRXlkY2IwRW5SZ1hDVkdCbG5mcnl4N0tSMnpNckdqaHFpTzM1eFBzNXVsdUFQOTlpU041NUpBMG02WTcyVGk3OFdFZlZGM002c1Q2TDEySXBlTS1xYlB0ZDFURlh6NTREWFJFa0J6ZVFXcmNIU1F1bEZSZTdmWFZrMUphVTg1MkRPQlZ6MER3T21zc2pqWXREcEVVMDdnem12WG5vMTQyMDk2NEtFem5Zc0JuZHB4MEZVWlBUTzNVRjJ0OGtad3pveEpIbWpyWEVtRy1mUllB0gGUAkFVX3lxTE10TEkwRUdLcXZaRmVIMjNBWmJvMk5XM0o1UHYzeXBXV0xaV3lvT1lDVFBpd3NmYmQ0Z1E3Z3pvVDNENTRFT0t3d21yYXhmdVUzMjVkWERqODZPekNaME82Zl9mN3lKcmNSQVEtdGY4aTZIWU82UmUzTU5wbGdTT1gxVWZUMEtRUVRSUi15QkMyWG1SVks4Qy1XMzc0SDBmM0djQ1FTZmFKNC11TEdhWURqTVJfSy16a2Q1N2gzT0tVdmo2MUJPRVp5U0pGN1ZSeTFKdV9jSEdqeWZsNWF0aGZhY29Kamo2LXJ0QUNPNWdtUWQtVUdrejF5SkY1N0JtclU1Uk9oMDk2ZV9saklUZXA5ZjhSag?oc=5",
+          "publisher": "The Times of India",
+          "published": "Mon, 30 Nov 2026 08:26:00 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "Why is the Stock Market Up Today? BSE Sensex Soars Over 750 Points; Nifty 50 Above 25,800 - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
+          "publisher": "Kotak Neo",
+          "published": "Mon, 30 Nov 2026 06:32:26 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "Stock markets rally in early trade on strong foreign fund inflows, buying in bank shares - The New Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV2QzUTVtbmVka0xwSXpDNWljc3h3eHRkYi11X29iSDkzQjhjQmIzX1BZYUFfSjAwanBabmxnakR4dUF6NF9razBVVXhLVUQ3OF9CYjdkV3VmT2lTY3AzQVBLYTJnX2ZaQXd4TFk4ZVRjbTVjTENrazVDZm92OEYxM1piRWs3d2ZfeHo0TTlvbUF1R1JuYTZ0d1VZT0N3aGZ5ajgxTjJRRzZaY2JhQXZZX0h3cDVHZ3hNR1BfV0syZ1M4RmE1bDFZREFQUjNuYXppQUVULXE0R3dZNUnSAegBQVVfeXFMTkNQYmxsVEF2akFPN0ZKUHV0V0RxUVdlR0prcjNqalFXTGhxLUxQcGdlaXRpVVpKZmVFVXJGSUJWQTZvR2JsWm9LVC1YdVZYdktOaUhOVEZKWGZQek9BREpVLV9TdE0xWnZQaXBjYlFLTWZQZVZGdl9xTGJsMGFWVmFZaC1yY0NHN2l2QjRVdFdSZEx4R05kUy1YLWFVV3dyS3FTQnpJZFNfQ0RIalZSMHp4eFhESG9ERWZPQUpEbGdFaFlrNGx5WEkwcUpKNlBWbjlYeHRBekJGbVdxNXhabWJDXy1aekVMSg?oc=5",
+          "publisher": "The New Indian Express",
+          "published": "Mon, 30 Nov 2026 05:02:00 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "Today's Market: Sensex Today Rallies 700 Points | Nifty Above 25,800 | Realty Stocks Shine - Indian Stock Market News - Equitymaster",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUFJqNmxXZlhsWmlfYmgzaGVMN3RRWlJ4cWNYQUlKS3VJUGtmaUFiMWRWSU1vMFJaTjBacXZheXc3UmhmS0VPbGNVQkczQTdOTW9GU0FmUk5TRVY1cmJmWE5ZX1VnbF9iZTdTeWxYNWE4Ni1LX1J3cU5zRTlSVUlWNndKbUZ0WXR0NFZpOFE2UTRvLVpiRUJDYVJFeDJWaWFkMVoxeXU5dTY5dFBlcDU2aXFZeFR3cXViTGd5VkQ2U2taX0xNdXBSZS0yZTA?oc=5",
+          "publisher": "Equitymaster",
+          "published": "Mon, 30 Nov 2026 04:13:55 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "Sensex Soars Nearly 700 Points, Nifty Skyrockets: Why Is Stock Market Rising Today? - ETV Bharat",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS1VvbFVOX2oxYW5YZ3lzMXBEaVRybEY5ZVZzb0xZMnBmMVhFNS1nUS03OVNZMUNTaGxJUDdwUjBlVTBaaWVBb0VHXzJ1dlhQY2RmQXJsWU1TTkRSRlFsS0NPRHk4Zm93RjNiWXFNalRBaHI0UGdteGl5VDc5dDBwdFV0d1JNcDNfc2NvNGJTY3pZeGl1STc2MXlBSXJSY0ptMkFLZ19MTGV2VWpDUks4NlRJc0U2WndDMnE4Tk5xV2tYTHJHMDRxUGJBbXpIZXE0TWVFb3pRT1fSAd4BQVVfeXFMTi1KLXBpUzB5NTgwMVdxd3dYTHFiZjd1VVBEY0dYVzkwSFJITThOYnY1M2x5Wl84XzljWW1uUFlDWHN2WXRJbFN1a3dMMHdKRHU5TnRGczFTTldVS1VVb2VPNU1TMnhnLVZ6RkowQVh5NlBwUTNETUJ1WXFnV3JjU2h2UkxxMnFvWHMzeUpNRVdvZmlPVzBQVUlKWnhOQmtmaG9zZnZ0YXpFOUdGczFtNWFBWnIxN3dKVmxyWEk2NWNaeXdaUDZPMXdKODlsZlR3MVVGYlpEMHdpWU1jYmt3?oc=5",
+          "publisher": "ETV Bharat",
+          "published": "Mon, 30 Nov 2026 04:10:35 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "Stock Market Today: Sensex opens above 83,900, Nifty crosses 25,750; Auto, Banks shine - Zee Business",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdXNTZWQyOHlBOUh0LVBlSUdzRl9TTGhkdlN6NHQ2dmV2cThIanoxQVJPU195OHQ4R0xLYzljbENBN19Ka1hYUjkyTlJ0ejQ4TDhzVFZyUjJPZXNVR0dVb0h1OGRjdzhLTmdieVNpcDFSanZ4ODNRZUxlTXNZNkNsQTRVaUNuMlNQazBibmplNGo4UW43ZlItTHIwYm4wX2F4ZV96YS1qMHBGa0xtMnVCWllRblU2VkVIZXo0WUxWNExGTjFYelE?oc=5",
+          "publisher": "Zee Business",
+          "published": "Mon, 30 Nov 2026 03:48:54 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "Sensex set for best November-month rally since 1993; will the gains last? - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdHlnOGZlUkVCWVE1RVBIVEc5QTM4akUySEIzcHRqa2lpV2x2NzVkYmY0ZWZzQWxCQXZUNlVHRU1PMU9CckMyNFhDUTFlbUJIcFA2U1pvc1JHRXNPeFNFcUZCbzZPMUJ1bDh4dUlzLUo1ZEN0bTBiTlhjNFhDdzRRZUVJb1BUeF9icE5BYjUzZmtVQ2J3VkpEM2FVaW1tTlA5Z2o3Y3JEN3JkMFRITWZWYk9zR3QwbGdfN1h6RjhuOV9xSGxvekhHWGJ0SmxIYW9iWGltZtIB2gFBVV95cUxQeUJpeWpodWVSX1h0ODk5Njl5UGx2ZzZmSWMzZmo1TXczejlhSkNTNHNRbnF2Sjc0RHF0bEZ3ZmFBZHFEdmxFZFVDNmdjZ0FoOW1BbTEzU3VfRlYxdXNOblpsZW05NnV3akFFNlNER3BGOWJ3dnNBZFJram1yTkI3YW8yZHI5Q1BrQVpaSVpMa2lRRUt3TE96aG1NOVczZkVVT3dObHhPMlRQZHVNOW96NzdBYmMwMlRiMG1DSV9UbVJzc2pkcEE3UkVsSC1odkJKMDNERmJ1VERIZw?oc=5",
+          "publisher": "Business Standard",
+          "published": "Mon, 30 Nov 2026 01:54:00 GMT",
+          "published_date": "2026-11-30",
+          "label": "positive",
+          "confidence": 0.85,
+          "positive_score": 0.7,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.7
+        },
+        {
+          "title": "BSE Sensex 30 Companies and List of BSE 30 Stocks - Equitymaster",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04UmkyUGVDMjNOWkJPbmtoVzlTR3cyWGx3d3dlVHZnUHFhVW93djFyQmswT0NwQWtvbGxraV9CLXdKenJka0VFR1Y4dHNYS3FlVXd2UTNlWTFvOXVwTE9MSkNJdXJaVlk2cFE?oc=5",
+          "publisher": "Equitymaster",
+          "published": "Mon, 07 Dec 2009 20:52:11 GMT",
+          "published_date": "2009-12-07",
+          "label": "neutral",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.1,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Nifty: Five reasons India's markets are sinking even when its economy is growing - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13eUZFdTFjQUFKSmQ5OVpacTRkRmhOOFFwSU5WTUkwdG13ZGZiLUk4T3BvYUlXZi05YWRldWFQRzlaZ24xTWhCdnhLWW53bHlJYUh6aGl5UjVHUjg?oc=5",
+          "publisher": "BBC",
+          "published": "Mon, 05 Oct 2026 07:00:00 GMT",
+          "published_date": "2026-10-05",
+          "label": "negative",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.7,
+          "neutral_score": 0.0,
+          "sentiment_score": -0.7
+        },
+        {
+          "title": "Sensex & Nifty Closing Bell, March 3, 2025: The BSE Sensex down 112.16 points, while the NSE Nifty50 closed at 22,119.30 - Groww",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDQ254TTFyb01YZzU5Z2ZMNk54ZlEtQ2FFWjVKRkdUR012d21Tam5MTVhUZ2lpcWVkeWxFQ1hGb0dZQlNLcVhyUmtKRHNhZnEzcjlkdTJFdkJKcGJ5NkVJMEtMeGFQcF81OTRPT3NlT1V1LW1R?oc=5",
+          "publisher": "Groww",
+          "published": "Mon, 03 Mar 2025 08:00:00 GMT",
+          "published_date": "2025-03-03",
+          "label": "neutral",
+          "confidence": 0.8,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.2,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "1986-2032: BSE 30 Companies - Then, Now and Beyond - Equitymaster",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdXJtVnAtdDVfOG1mR09NMzBaVkF4NGdGeXhRQ1RHWW1salpJc0gwaEFmN3Q3akxoNXpVdmhXdUszdDhGYlhuREdoa3hYbEp5aVdCUWVlcXNwdkkycEVrYkZkem1neUJqNi1yNnV6eGVfMzFLc08yWmFfRjg3dlBCWmxiV0RONWxSLWJ0MkRBaVB4a3pSZmY0RHZRUWhpWV85RFVIakFNaUlFRllJT1VaS0ZQMUZQbHBtejZ4Mzhjaw?oc=5",
+          "publisher": "Equitymaster",
+          "published": "Fri, 23 Sep 2022 07:00:00 GMT",
+          "published_date": "2022-09-23",
+          "label": "neutral",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.1,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "S&P BSE SENSEX (^BSESN) charts, data and news - Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5yYzlrMEVjMWljSjJsV2E1TUVwS0lfTEZVZDJXVHBMZWxBTjZLVXFrU2VoM2dTUXpQZzVISkxfa0VrT3JaY2VYamo0cUR6LWNuYlFDcTZSUQ?oc=5",
+          "publisher": "Yahoo Finance Singapore",
+          "published": "Fri, 19 May 2017 18:56:23 GMT",
+          "published_date": "2017-05-19",
+          "label": "neutral",
+          "confidence": 0.9,
+          "positive_score": 0.0,
+          "negative_score": 0.0,
+          "neutral_score": 0.1,
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Stock Market Update 12 June 2026: Sensex, Nifty 50 Rally After Market Opening - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVUVwYjdJbk5ZYnQta0NPejlxUk9jVi1sMFJzajhRa0EwVzRDSWd1WUFpSUJ1MlluelBuNTFHNXBXRUFBVGx2bUh3X0ZMSll3VjRnVEI5ZkJHQW1aTHNQM3kxYWk3c18tMkJqdGVrT1liUEViaFlKckZkd3Z3c2VvZlVTc1FtUQ?oc=5",
+          "publisher": "Kotak Neo",
+          "published": "Fri, 12 Jun 2026 07:00:00 GMT",
+          "published_date": "2026-06-12",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        },
+        {
+          "title": "Why Is the Stock Market Rising Today? Sensex Jumps 745 Points, Nifty Gains 1.13% - India Infoline",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU2VwSkRYRUlDUkMxaWZ2aGxWTUFNSmtlRUxQd19CVGpnb2lzV0xnZlBiVW1YZ0RqLUQ1UVV4TmRQblRjWTVFQ0tub3hBWTEzQV8yaGx1a2tuMFVLQ1J5cF9XOTBKUHdBcVZuTmx5UGVlV1ZpdHFhUkpHUnY4TmJ0T1kxVEwzOURoOHdGMzFjdmR1U3hPcjY1OHF1MkhNUWV3LXA4QVNPRjA2TUJkbUR5NG5KOUJDTFQ5THlfcw?oc=5",
+          "publisher": "India Infoline",
+          "published": "Fri, 09 Oct 2026 07:00:00 GMT",
+          "published_date": "2026-10-09",
+          "label": "positive",
+          "confidence": 0.9,
+          "positive_score": 0.8,
+          "negative_score": 0.0,
+          "neutral_score": 0.0,
+          "sentiment_score": 0.8
+        }
+      ],
+      "methodology_note": "Groq openai/gpt-oss-20b classifies the tone of public news headlines and summaries. Scores are model-generated text assessments, not calibrated probabilities, stock-return forecasts, recommendations, or investment advice."
+    }
+  },
+  "methodology_note": "Groq openai/gpt-oss-20b assesses public headline tone only; scores are not calibrated probabilities, stock-return forecasts, recommendations, or investment advice."
+}
